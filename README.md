@@ -1,10 +1,12 @@
 <h1 align="center"><a href="https://pan.baidu.com/s/1zGSc4mtch39snV2l6r18eA?pwd=kj1p">⬇ 短视频文案手机安装 · 百度网盘下载</a></h1>
 
-<p align="center"><strong>提取码</strong>　<code>kj1p</code>　·　链接已带提取码。打开后请选择 <strong>.apk</strong> 安装文件。</p>
+<p align="center"><strong>提取码</strong>　<code>kj1p</code>　·　<strong>2.1.1</strong>　·　网盘显示 3.5G　·　内含专用翻译模型</p>
 
-> GitHub 直載版正在上傳及核對。現在可從上方百度網盤下載，網盤版本請以實際檔名為準。
+点「提取文件」→「短视频文案手机安装」→「2.1.1」，下载 `短视频文案-手机离线版-2.1.1.apk`。链接已带提取码。
 
-**短視頻文案** 是免費的 Android 短影音創作工具。 手機錄一段口播，就能轉成文字、整理成腳本，再匯出字幕。也可以從照片、文件或自己的影片開始。預設使用手機離線模式，無需註冊、購買會員或連接電腦。
+> GitHub 2.1.2 正在上傳與核對。網盤 2.1.1 可直接安裝。若想留言或回報問題，請使用下方的 GitHub 連結。
+
+**短視頻文案** 是免費的 Android 短影音創作工具。手機錄一段口播，就能轉成文字、整理成腳本，再匯出字幕。也可以從照片、文件或自己的影片開始。預設使用手機離線模式，無需註冊、購買會員或連接電腦。
 
 [**查看 Android 發行進度**](https://github.com/shihwally/short-video-copywriter/releases)　·　[完整使用教學](docs/guide.md)　·　[回報 Bug](https://github.com/shihwally/short-video-copywriter/issues/new?template=bug.yml)　·　[給作者留言](https://github.com/shihwally/short-video-copywriter/issues/new?template=question.yml)
 
@@ -12,7 +14,7 @@
 | :--: | :--: | :--: | :--: |
 | <img src="docs/images/home.png" width="226" alt="首頁與提取工具"> | <img src="docs/images/create.png" width="226" alt="搜尋 152 個創作工具"> | <img src="docs/images/video.png" width="226" alt="使用分享連結及本機影片"> | <img src="docs/images/modes.png" width="226" alt="手機離線、電腦加速和自動切換"> |
 
-## 第一次安裝
+## 第一次安裝 GitHub 2.1.2 版
 
 1. 在 **64 位 Android 8.0 或更新版本**的手機下載 [WenanStudio-2.1.2.apk](https://github.com/shihwally/short-video-copywriter/releases)。約 **1.92 GB**，含 2B 模型與離線資源。建議連 Wi-Fi，先留約 12 GB 可用空間。
 2. 從檔案管理器的「下載」開啟 APK，依系統提示安裝。只要這一個檔案。已有舊版時，請先[備份](docs/guide.md#backup)，再選「更新」，保留原應用程式資料。
@@ -45,7 +47,7 @@
 - [**提問、建議或留言**](https://github.com/shihwally/short-video-copywriter/issues/new?template=question.yml)　告訴我你想做什麼、卡在哪裡。
 - [**查看討論與作者回覆**](https://github.com/shihwally/short-video-copywriter/issues)　相同問題可直接在原討論串留言。
 
-App 裡也可以從「我的 → 关于本 App → 联系作者」進入 GitHub。公開留言需登入 GitHub，填好表單並送出才會發布。請先遮住截圖中的私人內容。點「保存到手机」的本機筆記不會傳給作者。
+在 2.1.2 的 App 裡也可以從「我的 → 关于本 App → 联系作者」進入 GitHub。公開留言需登入 GitHub，填好表單並送出才會發布。請先遮住截圖中的私人內容。點「保存到手机」的本機筆記不會傳給作者。
 
 ## 授權與開發
 

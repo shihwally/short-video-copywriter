@@ -1,14 +1,16 @@
 <h1 align="center"><a href="https://pan.baidu.com/s/1zGSc4mtch39snV2l6r18eA?pwd=kj1p">⬇ 短视频文案手机安装 · 百度网盘下载</a></h1>
 
-<p align="center"><strong>提取码</strong>　<code>kj1p</code>　·　链接已带提取码。打开后请选择 <strong>.apk</strong> 安装文件。</p>
+<p align="center"><strong>提取码</strong>　<code>kj1p</code>　·　<strong>2.1.1</strong>　·　网盘显示 3.5G　·　内含专用翻译模型</p>
+
+点「提取文件」→「短视频文案手机安装」→「2.1.1」，下载 `短视频文案-手机离线版-2.1.1.apk`。链接已带提取码。
+
+> GitHub 2.1.2 正在上傳與核對。網盤 2.1.1 可直接安裝。若想留言或回報問題，請使用下方的 GitHub 連結。
 
 # 短視頻文案使用指南
 
-> GitHub 直載版正在上傳及核對。現在可從上方百度網盤下載，網盤版本請以實際檔名為準。
-
 [回到首頁](../README.md) · [下載 Android 安裝包](https://github.com/shihwally/short-video-copywriter/releases) · [報告 Bug](https://github.com/shihwally/short-video-copywriter/issues/new?template=bug.yml) · [提問或建議](https://github.com/shihwally/short-video-copywriter/issues/new?template=question.yml)
 
-手機桌面名稱是「短视频文案」。說明中的按鈕沿用 App 的簡體字，方便你對照螢幕。以下適用於 2.1.2 的 Android 版。
+手機桌面名稱是「短视频文案」。說明中的按鈕沿用 App 的簡體字，方便你對照螢幕。以下按 GitHub 2.1.2 版說明。若使用網盤 2.1.1，翻譯模型已內建，回報及留言請直接使用本頁連結。
 
 | 想完成的事 | 從哪裡開始 | 會得到什麼 |
 | --- | --- | --- |
@@ -24,6 +26,20 @@
 
 <a id="install"></a>
 ## 1. 安裝與更新
+
+**網盤 2.1.1**　提取後進入「短视频文案手机安装 → 2.1.1」，只下載 `短视频文案-手机离线版-2.1.1.apk`。提取碼沒有自動帶入時請填 `kj1p`。網盤顯示 3.5G。這個版本已包含專用翻譯模型，可以略過第 6 節的模型匯入。要安裝新版，請先備份個人資料，再用相同簽名的新版 APK 更新。
+
+<details><summary>核對 2.1.1 原始安裝檔</summary>
+
+原始發行檔共 3,780,267,236 位元組。以下為原始安裝檔的 SHA-256，供網盤下載後核對。
+
+```text
+ed7f7a12a60e4f2ed940059bc06828eec4290d0a15ad0035240cb08abf27efe4
+```
+
+</details>
+
+**GitHub 2.1.2**　以下為新版安裝方法。兩個版本擇一即可。
 
 1. 使用 **64 位 Android 8.0 或以上**的手機，建議在 Wi-Fi 下下載。正式版含 ARM64 與 x86_64，沒有 iPhone 版。大型離線模型對記憶體和儲存空間要求較高，建議先留出約 12 GB，影片和匯出檔另計。
 2. 到 [發行頁](https://github.com/shihwally/short-video-copywriter/releases) 展開 **Assets**，只下載 **WenanStudio-2.1.2.apk**，大小約 1.92 GB。下載程式不必登入 GitHub。Source code 是開發者用的壓縮檔，GGUF 是選用的翻譯模型。
