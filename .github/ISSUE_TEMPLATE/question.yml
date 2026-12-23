@@ -1,6 +1,8 @@
 name: '使用提問或功能建議 / 留言'
 description: '不確定怎麼操作，或想建議一個功能'
 title: '[留言] '
+assignees:
+  - shihwally
 body:
   - type: markdown
     attributes:

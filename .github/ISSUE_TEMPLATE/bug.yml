@@ -1,6 +1,8 @@
 name: '回報 Bug / 报告问题'
 description: '閃退、下載失敗、無法匯出或與預期不同'
 title: '[Bug] '
+assignees:
+  - shihwally
 body:
   - type: markdown
     attributes:

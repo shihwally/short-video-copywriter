@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">短视频文案</string>
+    <string name="playback_position">%1$s / %2$s</string>
+    <color name="dark_teal">#0B4649</color>
+    <style name="AppTheme" parent="BaseTheme" />
+    <style name="BaseTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F2F6F5</item>
+        <item name="android:colorAccent">#00796E</item>
+        <item name="android:navigationBarColor">#143C41</item>
+        <item name="android:statusBarColor">#F2F6F5</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>

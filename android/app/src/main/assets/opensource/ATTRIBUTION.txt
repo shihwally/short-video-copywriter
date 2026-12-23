@@ -1,0 +1,37 @@
+短视频文案 · Android
+Copyright (c) 2026 shihwally and contributors. Original sources licensed under MIT.
+Project, notices, build instructions and source: https://github.com/shihwally/short-video-copywriter
+License texts are in assets/opensource, res/raw and the original component archives.
+No sponsorship, affiliation with, or approval by any platform is implied.
+
+Bundled data, resources and model credits
+Qwen3-VL-2B-Instruct Q4_K_M and Q8_0 projection by Qwen Team, Apache 2.0.
+https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct-GGUF
+SenseVoiceSmall by Alibaba Group / FunAudioLLM (FunASR). ONNX conversion by sherpa-onnx contributors.
+sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17
+https://github.com/FunAudioLLM/SenseVoice
+https://github.com/modelscope/FunASR/blob/main/MODEL_LICENSE
+Kokoro-82M by hexgrad, ONNX voice resources packaged by sherpa-onnx, Apache 2.0.
+https://huggingface.co/hexgrad/Kokoro-82M
+eSpeak NG data by eSpeak NG contributors. https://github.com/espeak-ng/espeak-ng
+OpenCC dictionary files by BYVoid and contributors, Apache 2.0.
+https://github.com/BYVoid/OpenCC/tree/ver.1.1.9/data/dictionary
+Optional translation model by Google Research, quantized by hs-hf, Apache 2.0.
+https://huggingface.co/hs-hf/madlad400-3b-mt-gguf
+Optional 4B weights are not distributed with this release.
+
+Library and tooling acknowledgments
+llama.cpp by Georgi Gerganov and contributors, MIT.
+https://github.com/ggml-org/llama.cpp/tree/b4768955c47f8052710dbbe0cbf816f9e7aca93d
+sherpa-onnx 2.0.3 by k2-fsa contributors, Apache 2.0. https://github.com/k2-fsa/sherpa-onnx
+ONNX Runtime by Microsoft, MIT. https://github.com/microsoft/onnxruntime
+FFmpegKit audio 6.0.1 by maxrave-dev and FFmpegKit contributors, LGPL 3.0.
+https://github.com/maxrave-dev/ffmpeg-kit-16KB
+FFmpeg, libraries and license notices: see the audio AAR res/raw folder and https://ffmpeg.org/
+Python Software Foundation, CPython 3.13 and bundled third party packages. https://www.python.org/
+Chaquopy by Malcolm Smith and contributors. https://chaquo.com/chaquopy/
+yt-dlp (Python wheel 2026.12.12), see its license. https://github.com/yt-dlp/yt-dlp
+AndroidX, Kotlin, OkHttp 4.12.0, Okio 3.6.0, ZXing Core 3.5.3, PDFBox Android 2.0.27.0, Apache 2.0.
+Google ML Kit text recognition uses Google terms. https://developers.google.com/ml-kit/terms
+jsoup 1.18.3 by Jonathan Hedley, MIT. https://jsoup.org/
+Other upstream notices are bundled beside this file, including MediaParser, StreamSave and btch-downloader.

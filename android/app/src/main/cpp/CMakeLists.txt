@@ -1,0 +1,31 @@
+cmake_minimum_required(VERSION 3.22)
+project(wenan_mobile LANGUAGES C CXX)
+set(CMAKE_POSITION_INDEPENDENT_CODE ON)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(BUILD_SHARED_LIBS OFF CACHE BOOL "" FORCE)
+foreach(flag LLAMA_BUILD_COMMON LLAMA_BUILD_TESTS LLAMA_BUILD_EXAMPLES LLAMA_BUILD_TOOLS
+    LLAMA_BUILD_SERVER LLAMA_CURL LLAMA_OPENSSL LLAMA_LLGUIDANCE GGML_OPENMP GGML_LLAMAFILE
+    GGML_NATIVE GGML_CPU_ALL_VARIANTS GGML_RPC GGML_BLAS GGML_CUDA GGML_VULKAN
+    GGML_AVX GGML_AVX2 GGML_AVX512 GGML_BMI2 GGML_F16C GGML_FMA GGML_SSE42
+    GGML_CCACHE LLAMA_FATAL_WARNINGS GGML_FATAL_WARNINGS)
+    set(${flag} OFF CACHE BOOL "" FORCE)
+endforeach()
+if(ANDROID_ABI STREQUAL "arm64-v8a")
+    # Optimized for newer arm64 devices, and retain a generic build for older chips.
+    if(WENAN_DOT)
+        set(GGML_CPU_ARM_ARCH "armv8.2-a+dotprod+fp16" CACHE STRING "" FORCE)
+    else()
+        set(GGML_CPU_ARM_ARCH "armv8-a" CACHE STRING "" FORCE)
+    endif()
+endif()
+if(NOT EXISTS "${LLAMA_SRC}/include/llama.h")
+    message(FATAL_ERROR "Provide LLAMA_SRC matching the pinned upstream commit in tools/build_native.py")
+endif()
+set(LLAMA_INSTALL_VERSION 1.0.0)
+add_subdirectory("${LLAMA_SRC}" ll EXCLUDE_FROM_ALL)
+add_subdirectory("${LLAMA_SRC}/tools/mtmd" vision EXCLUDE_FROM_ALL)
+add_library(wenan_llm SHARED inference.cpp)
+target_include_directories(wenan_llm PRIVATE "${LLAMA_SRC}/include" "${LLAMA_SRC}/tools/mtmd")
+target_link_libraries(wenan_llm PRIVATE mtmd llama log android)
+target_link_options(wenan_llm PRIVATE "-Wl,-z,max-page-size=16384" "-Wl,--exclude-libs,ALL" "-Wl,--gc-sections" "-Wl,-s")

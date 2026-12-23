@@ -1,0 +1,3232 @@
+[
+  {
+    "key": "acne_warning",
+    "title": "痘痘预警",
+    "group": "生活",
+    "number": 1,
+    "fields": [
+      {
+        "name": "了解脸上各个位置长痘的原因",
+        "type": "body",
+        "example": "额头最近容易长痘，怎么护理",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "agreement",
+    "title": "合同模板",
+    "group": "办公",
+    "number": 2,
+    "fields": [
+      {
+        "name": "编写合同模版",
+        "type": "body",
+        "example": "出租一间画室，租期一年，月租两千",
+        "limit": 2500
+      },
+      {
+        "name": "分类",
+        "type": "choice",
+        "options": [
+          "买卖合同",
+          "租赁合同",
+          "贷款合同",
+          "技术合同",
+          "委托合同",
+          "承揽合同",
+          "赠与合同",
+          "劳动合同",
+          "婚姻合同",
+          "自定义"
+        ],
+        "customMax": 20
+      }
+    ]
+  },
+  {
+    "key": "desword",
+    "title": "AI绘画描述词",
+    "group": "创意",
+    "number": 3,
+    "fields": [
+      {
+        "name": "绘画描述词生成器",
+        "type": "body",
+        "example": "海边的旧灯塔，雨刚停，水彩",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "annual_summary",
+    "title": "年会总结",
+    "group": "办公",
+    "number": 4,
+    "fields": [
+      {
+        "name": "年会总结",
+        "type": "body",
+        "example": "年度门店新增三家，推出周末读书会",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "antithetical",
+    "title": "对联",
+    "group": "创意",
+    "number": 5,
+    "fields": [
+      {
+        "name": "写对联",
+        "type": "body",
+        "example": "春节，书房，春风",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "apologies",
+    "title": "致歉文",
+    "group": "生活",
+    "number": 6,
+    "fields": [
+      {
+        "name": "致歉文关键词",
+        "type": "body",
+        "example": "会议迟到十分钟，让对方久等",
+        "limit": 2500
+      },
+      {
+        "name": "致歉对象",
+        "type": "choice",
+        "options": [
+          "客户",
+          "爱人",
+          "上司",
+          "老师",
+          "朋友",
+          "同事",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "字数",
+        "type": "number",
+        "limit": 2000
+      }
+    ]
+  },
+  {
+    "key": "article_exp",
+    "title": "文章扩写",
+    "group": "写作",
+    "number": 7,
+    "fields": [
+      {
+        "name": "扩写文章内容",
+        "type": "body",
+        "example": "外婆把一把旧伞放在门口，窗外下起了雨。",
+        "limit": 2500
+      },
+      {
+        "name": "字数",
+        "type": "number",
+        "limit": 2000
+      }
+    ]
+  },
+  {
+    "key": "article_main",
+    "title": "文章总结",
+    "group": "写作",
+    "number": 8,
+    "fields": [
+      {
+        "name": "总结文章内容",
+        "type": "body",
+        "example": "社区把闲置空地改成菜园，每周六居民轮值，收成送到食堂。",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "ask_for_leave",
+    "title": "大学生请假条",
+    "group": "教育",
+    "number": 9,
+    "fields": [
+      {
+        "name": "写一份大学生请假条",
+        "type": "body",
+        "example": "周五下午需去医院复诊，已约好同学转交作业",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "brand_brief",
+    "title": "一句话介绍品牌",
+    "group": "营销",
+    "number": 10,
+    "fields": [
+      {
+        "name": "设计品牌介绍语",
+        "type": "body",
+        "example": "山间邮局，一家为徒步者寄明信片的小店",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "break_up",
+    "title": "分手理由",
+    "group": "生活",
+    "number": 11,
+    "fields": [
+      {
+        "name": "生成分手理由",
+        "type": "body",
+        "example": "工作长期异地，希望平和地结束这段关系",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "business_plan",
+    "title": "商业企划",
+    "group": "营销",
+    "number": 12,
+    "fields": [
+      {
+        "name": "撰写商业企划书",
+        "type": "body",
+        "example": "想在社区开一家旧书交换咖啡店",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "buy_comment",
+    "title": "网购评论生成器",
+    "group": "电商",
+    "number": 13,
+    "fields": [
+      {
+        "name": "网购评论生成",
+        "type": "body",
+        "example": "买的保温杯不漏水，杯盖有点紧",
+        "limit": 2500
+      },
+      {
+        "name": "字数",
+        "type": "number",
+        "limit": 200
+      }
+    ]
+  },
+  {
+    "key": "catchopen",
+    "title": "短视频吸睛开头",
+    "group": "短视频",
+    "number": 14,
+    "fields": [
+      {
+        "name": "请帮我写",
+        "type": "body",
+        "example": "下班后用二十分钟，做完两菜一汤",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "character",
+    "title": "人物塑造",
+    "group": "创意",
+    "number": 15,
+    "fields": [
+      {
+        "name": "人物塑造",
+        "type": "body",
+        "example": "刚毕业的摄影师，在小城修旧照，讨厌告别",
+        "limit": 2500
+      },
+      {
+        "name": "选择语气",
+        "type": "choice",
+        "options": [
+          "幽默",
+          "专业",
+          "正式得体",
+          "有说服力",
+          "热情",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "叙述人称",
+        "type": "text",
+        "limit": 1000
+      }
+    ]
+  },
+  {
+    "key": "chef_dish",
+    "title": "大厨私房菜",
+    "group": "生活",
+    "number": 16,
+    "fields": [
+      {
+        "name": "菜谱菜名",
+        "type": "body",
+        "example": "豆腐和番茄，两个人吃",
+        "limit": 2500
+      },
+      {
+        "name": "菜系",
+        "type": "choice",
+        "options": [
+          "卤菜",
+          "川菜",
+          "粤菜",
+          "苏菜",
+          "闽菜",
+          "浙菜",
+          "湘菜",
+          "徽菜",
+          "日本料理",
+          "韩国料理",
+          "东南亚菜",
+          "法国菜",
+          "不知道",
+          "自定义"
+        ],
+        "customMax": 20
+      }
+    ]
+  },
+  {
+    "key": "city_walk",
+    "title": "City Walk攻略",
+    "group": "旅行",
+    "number": 17,
+    "fields": [
+      {
+        "name": "CityWalk攻略",
+        "type": "body",
+        "example": "成都，想逛老街和茶馆",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "composition",
+    "title": "作文",
+    "group": "教育",
+    "number": 18,
+    "fields": [
+      {
+        "name": "作文主题",
+        "type": "body",
+        "example": "第一次独自坐火车回家",
+        "limit": 2500
+      },
+      {
+        "name": "想要内容",
+        "type": "choice",
+        "options": [
+          "灵感",
+          "标题",
+          "大纲",
+          "开头段",
+          "正文",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "作文体裁",
+        "type": "choice",
+        "options": [
+          "记叙文",
+          "议论文",
+          "说明文",
+          "日记",
+          "杂文",
+          "应用文",
+          "小说",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "字数",
+        "type": "number",
+        "limit": 1000
+      },
+      {
+        "name": "学生类别",
+        "type": "choice",
+        "options": [
+          "小学生",
+          "中学生",
+          "大学生",
+          "雅思大作文",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "风格",
+        "type": "choice",
+        "options": [
+          "正式",
+          "专业",
+          "幽默",
+          "热情",
+          "说服力",
+          "自定义"
+        ],
+        "customMax": 20
+      }
+    ]
+  },
+  {
+    "key": "computer",
+    "title": "电脑故障排查",
+    "group": "生活",
+    "number": 19,
+    "fields": [
+      {
+        "name": "电脑故障排查",
+        "type": "body",
+        "example": "笔记本接上外接屏，合盖后黑屏",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "congra",
+    "title": "写贺词",
+    "group": "生活",
+    "number": 20,
+    "fields": [
+      {
+        "name": "撰写各种贺词",
+        "type": "body",
+        "example": "老朋友的新书店开张",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "content_wn",
+    "title": "内容文案",
+    "group": "营销",
+    "number": 21,
+    "fields": [
+      {
+        "name": "内容文案",
+        "type": "body",
+        "example": "周末在旧仓库举办城市摄影展",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "copy_write",
+    "title": "创意文案",
+    "group": "自媒体",
+    "number": 22,
+    "fields": [
+      {
+        "name": "文案关键词",
+        "type": "body",
+        "example": "春天第一次在阳台种出番茄",
+        "limit": 2500
+      },
+      {
+        "name": "文案类型",
+        "type": "choice",
+        "options": [
+          "独立清醒",
+          "氛围感",
+          "小众情绪",
+          "自由随性",
+          "热爱生活",
+          "人生感悟",
+          "小红书文案",
+          "创意文案",
+          "治愈",
+          "情感",
+          "带货文案",
+          "自定义"
+        ],
+        "customMax": 20
+      }
+    ]
+  },
+  {
+    "key": "cover_letter",
+    "title": "求职信",
+    "group": "办公",
+    "number": 23,
+    "fields": [
+      {
+        "name": "撰写求职信",
+        "type": "body",
+        "example": "应聘产品设计师，负责过无障碍改版和用户调研",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "creationweek",
+    "title": "写周报",
+    "group": "办公",
+    "number": 24,
+    "fields": [
+      {
+        "name": "周报内容",
+        "type": "body",
+        "example": "修复三个支付问题，访谈五位用户，下周上线新版本",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "crosstalk_script",
+    "title": "相声剧本",
+    "group": "创意",
+    "number": 25,
+    "fields": [
+      {
+        "name": "相声剧本",
+        "type": "body",
+        "example": "两个人第一次学做直播",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "customer_reply",
+    "title": "客服回复",
+    "group": "办公",
+    "number": 26,
+    "fields": [
+      {
+        "name": "用户问题",
+        "type": "body",
+        "example": "我昨天订的书还没收到，请问到哪了？",
+        "limit": 2500
+      },
+      {
+        "name": "客服类型",
+        "type": "text",
+        "limit": 1000
+      }
+    ]
+  },
+  {
+    "key": "dating_guidance",
+    "title": "约会指导",
+    "group": "生活",
+    "number": 27,
+    "fields": [
+      {
+        "name": "女神特征",
+        "type": "body",
+        "example": "对方喜欢看展，怕吵，周末下午有空",
+        "limit": 2500
+      },
+      {
+        "name": "字数",
+        "type": "number",
+        "limit": 2000
+      }
+    ]
+  },
+  {
+    "key": "dating_invite",
+    "title": "约会邀请",
+    "group": "生活",
+    "number": 28,
+    "fields": [
+      {
+        "name": "女神性格",
+        "type": "body",
+        "example": "喜欢散步和植物，周日下午有空",
+        "limit": 2500
+      },
+      {
+        "name": "字数",
+        "type": "number",
+        "limit": 2000
+      }
+    ]
+  },
+  {
+    "key": "deed",
+    "title": "写事迹",
+    "group": "办公",
+    "number": 29,
+    "fields": [
+      {
+        "name": "写事迹",
+        "type": "body",
+        "example": "社区志愿者每周上门帮独居老人换书",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "delivery",
+    "title": "外卖评论",
+    "group": "电商",
+    "number": 30,
+    "fields": [
+      {
+        "name": "外卖返现好评",
+        "type": "body",
+        "example": "点了番茄牛腩饭，汤汁足，米饭有点软",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "delivery_copy",
+    "title": "带货文案",
+    "group": "电商",
+    "number": 31,
+    "fields": [
+      {
+        "name": "产品信息",
+        "type": "body",
+        "example": "可折叠的便携水壶，空瓶能压扁放包里",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "discipline",
+    "title": "学科出题",
+    "group": "教育",
+    "number": 32,
+    "fields": [
+      {
+        "name": "关键词",
+        "type": "body",
+        "example": "认识春天的颜色",
+        "limit": 2500
+      },
+      {
+        "name": "题目类型",
+        "type": "choice",
+        "options": [
+          "选择题",
+          "判断题",
+          "问答题",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "教育阶段",
+        "type": "choice",
+        "options": [
+          "学前教育",
+          "小学",
+          "初中",
+          "高中",
+          "大学",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "科目",
+        "type": "choice",
+        "options": [
+          "语文",
+          "数学",
+          "英语",
+          "地理",
+          "物理",
+          "生物",
+          "化学",
+          "政治",
+          "历史",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "是否有答案",
+        "type": "choice",
+        "options": [
+          "有",
+          "无",
+          "自定义"
+        ],
+        "customMax": 20
+      }
+    ]
+  },
+  {
+    "key": "document",
+    "title": "公文撰写",
+    "group": "办公",
+    "number": 33,
+    "fields": [
+      {
+        "name": "请帮我写",
+        "type": "body",
+        "example": "员工申请开具在职证明",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "documents",
+    "title": "公司文件管控",
+    "group": "办公",
+    "number": 34,
+    "fields": [
+      {
+        "name": "文件分享策略",
+        "type": "body",
+        "example": "设计团队只允许成员查看项目初稿",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "ecommerce",
+    "title": "电商",
+    "group": "电商",
+    "number": 35,
+    "fields": [
+      {
+        "name": "电商产品关键词",
+        "type": "body",
+        "example": "手冲咖啡滤杯，陶瓷材质，适合一到两人",
+        "limit": 2500
+      },
+      {
+        "name": "想要内容",
+        "type": "choice",
+        "options": [
+          "产品简介",
+          "产品卖点罗列",
+          "产品SEO优化",
+          "产品特性描述",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "风格",
+        "type": "choice",
+        "options": [
+          "正式",
+          "专业",
+          "说服力",
+          "热情",
+          "幽默",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "字数",
+        "type": "number",
+        "limit": 1000
+      }
+    ]
+  },
+  {
+    "key": "english_spelling",
+    "title": "英语拼写检查器",
+    "group": "教育",
+    "number": 36,
+    "fields": [
+      {
+        "name": "检查英语单词错误",
+        "type": "body",
+        "example": "I realy like reading books in the libary.",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "essay_writing",
+    "title": "申论写作",
+    "group": "教育",
+    "number": 37,
+    "fields": [
+      {
+        "name": "申论写作",
+        "type": "body",
+        "example": "从社区图书角谈公共文化空间的建设",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "evening_plan",
+    "title": "晚会策划案",
+    "group": "办公",
+    "number": 38,
+    "fields": [
+      {
+        "name": "晚会策划",
+        "type": "body",
+        "example": "校庆文艺晚会，时长九十分钟",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "event_plan",
+    "title": "产品运营策划",
+    "group": "营销",
+    "number": 39,
+    "fields": [
+      {
+        "name": "活动策划方案",
+        "type": "body",
+        "example": "给书店会员设计夏季换书活动",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "exam",
+    "title": "考试复习助手",
+    "group": "教育",
+    "number": 40,
+    "fields": [
+      {
+        "name": "了解知识点的基本原理和考试例题",
+        "type": "body",
+        "example": "勾股定理",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "excel",
+    "title": "EXCEL公式生成",
+    "group": "办公",
+    "number": 41,
+    "fields": [
+      {
+        "name": "EXCEL公式描述",
+        "type": "body",
+        "example": "求 B2 到 B20 中所有大于零数字的平均值",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "favorable",
+    "title": "好评文案",
+    "group": "电商",
+    "number": 42,
+    "fields": [
+      {
+        "name": "商品名称",
+        "type": "body",
+        "example": "茶具礼盒，包装牢靠且颜色和照片一致",
+        "limit": 2500
+      },
+      {
+        "name": "平台",
+        "type": "choice",
+        "options": [
+          "淘宝",
+          "天猫",
+          "京东",
+          "拼多多",
+          "唯品会",
+          "考拉海购",
+          "抖音",
+          "美团外卖",
+          "饿了么外卖",
+          "口碑",
+          "大众点评",
+          "餐厅",
+          "无",
+          "自定义"
+        ],
+        "customMax": 20
+      }
+    ]
+  },
+  {
+    "key": "film_review",
+    "title": "电影影评",
+    "group": "自媒体",
+    "number": 43,
+    "fields": [
+      {
+        "name": "电影影评",
+        "type": "body",
+        "example": "电影《小城之春》里的空间与人物关系",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "folktale",
+    "title": "抖音民间故事",
+    "group": "短视频",
+    "number": 44,
+    "fields": [
+      {
+        "name": "抖音民间故事-定制",
+        "type": "body",
+        "example": "山里迷路的书生和一只带路的狐狸",
+        "limit": 2500
+      },
+      {
+        "name": "语言风格",
+        "type": "choice",
+        "options": [
+          "幽默",
+          "恐惧",
+          "有趣",
+          "现实",
+          "情感",
+          "超现实",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "元素类型",
+        "type": "choice",
+        "options": [
+          "通用",
+          "白狐",
+          "赶考",
+          "新郎",
+          "尼姑",
+          "姻缘",
+          "人参",
+          "丫鬟",
+          "白蛇",
+          "乞丐",
+          "行善",
+          "报恩",
+          "富翁",
+          "自定义"
+        ],
+        "customMax": 20
+      }
+    ]
+  },
+  {
+    "key": "friends",
+    "title": "朋友圈神器",
+    "group": "自媒体",
+    "number": 45,
+    "fields": [
+      {
+        "name": "主题/关键词",
+        "type": "body",
+        "example": "清晨去河堤跑步，发现第一树花开了",
+        "limit": 2500
+      },
+      {
+        "name": "语言风格",
+        "type": "choice",
+        "options": [
+          "浪漫文艺",
+          "诗情画意",
+          "网络流行",
+          "自定义"
+        ],
+        "customMax": 20
+      }
+    ]
+  },
+  {
+    "key": "give_name",
+    "title": "起名字",
+    "group": "生活",
+    "number": 46,
+    "fields": [
+      {
+        "name": "名字关键词",
+        "type": "body",
+        "example": "姓林，名字里想有山或水的意象",
+        "limit": 2500
+      },
+      {
+        "name": "性别",
+        "type": "choice",
+        "options": [
+          "男生",
+          "女生",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "字数",
+        "type": "choice",
+        "options": [
+          "2",
+          "3",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "组数",
+        "type": "number",
+        "limit": 30
+      }
+    ]
+  },
+  {
+    "key": "gktheme",
+    "title": "高考作文写作",
+    "group": "教育",
+    "number": 47,
+    "fields": [
+      {
+        "name": "生成一篇高考作文",
+        "type": "body",
+        "example": "如何看待工具越来越智能，人仍需要独立思考",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "graduate",
+    "title": "考研题目",
+    "group": "教育",
+    "number": 48,
+    "fields": [
+      {
+        "name": "考研题目关键词/描述语",
+        "type": "body",
+        "example": "通过等式变形求极限",
+        "limit": 2500
+      },
+      {
+        "name": "科目",
+        "type": "choice",
+        "options": [
+          "数学",
+          "政治",
+          "英语",
+          "专业课",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "专业",
+        "type": "text",
+        "limit": 1000
+      }
+    ]
+  },
+  {
+    "key": "homemade_tea",
+    "title": "奶茶自制",
+    "group": "生活",
+    "number": 49,
+    "fields": [
+      {
+        "name": "奶茶制作攻略",
+        "type": "body",
+        "example": "红茶、鲜奶、黑糖，两杯",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "horror_story",
+    "title": "恐怖故事生成器",
+    "group": "创意",
+    "number": 50,
+    "fields": [
+      {
+        "name": "生成恐怖故事",
+        "type": "body",
+        "example": "废弃剧院里每晚都会响起掌声",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "inspiration",
+    "title": "内容灵感",
+    "group": "自媒体",
+    "number": 51,
+    "fields": [
+      {
+        "name": "主题",
+        "type": "body",
+        "example": "一场雨后的小巷",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "interview_tip",
+    "title": "面试指导",
+    "group": "办公",
+    "number": 52,
+    "fields": [
+      {
+        "name": "提供岗位面试指导",
+        "type": "body",
+        "example": "准备面试汽车销售顾问",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "jointly",
+    "title": "短视频文案（联名策划）",
+    "group": "营销",
+    "number": 53,
+    "fields": [
+      {
+        "name": "策划文案",
+        "type": "body",
+        "example": "独立咖啡馆与街角花店联名",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "kpisc",
+    "title": "KPI生成",
+    "group": "办公",
+    "number": 54,
+    "fields": [
+      {
+        "name": "拆解季度KPI",
+        "type": "body",
+        "example": "下季度提升产品回访率，试点每周主动跟进",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "lesson_plan",
+    "title": "教案撰写",
+    "group": "教育",
+    "number": 55,
+    "fields": [
+      {
+        "name": "撰写教案",
+        "type": "body",
+        "example": "初中数学课，讲解一次函数图像",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "life_tips",
+    "title": "生活小妙招",
+    "group": "生活",
+    "number": 56,
+    "fields": [
+      {
+        "name": "生活小妙招",
+        "type": "body",
+        "example": "白衬衫沾上咖啡",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "mail",
+    "title": "写邮件",
+    "group": "办公",
+    "number": 57,
+    "fields": [
+      {
+        "name": "邮件大致要求",
+        "type": "body",
+        "example": "邀请客户下周三到工作室看新样品",
+        "limit": 2500
+      },
+      {
+        "name": "语言",
+        "type": "choice",
+        "options": [
+          "中文",
+          "英文",
+          "韩语",
+          "日语",
+          "法语",
+          "自定义"
+        ],
+        "customMax": 20
+      }
+    ]
+  },
+  {
+    "key": "marketing",
+    "title": "营销文章",
+    "group": "营销",
+    "number": 58,
+    "fields": [
+      {
+        "name": "营销标题",
+        "type": "body",
+        "example": "如何为小户型选一张合适的书桌",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "market_title",
+    "title": "营销标题",
+    "group": "营销",
+    "number": 59,
+    "fields": [
+      {
+        "name": "产品关键词",
+        "type": "body",
+        "example": "适合城市骑行的轻便雨衣",
+        "limit": 2500
+      },
+      {
+        "name": "内容",
+        "type": "choice",
+        "options": [
+          "广告描述",
+          "广告标题",
+          "营销文章",
+          "广告语",
+          "广告标语",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "风格",
+        "type": "choice",
+        "options": [
+          "专业",
+          "热情",
+          "正式",
+          "高级",
+          "幽默",
+          "有吸引力的",
+          "说服力",
+          "自定义"
+        ],
+        "customMax": 20
+      }
+    ]
+  },
+  {
+    "key": "media",
+    "title": "新媒体写作",
+    "group": "自媒体",
+    "number": 60,
+    "fields": [
+      {
+        "name": "新媒体写作",
+        "type": "choice",
+        "options": [
+          "小红书种草文案",
+          "小红书笔记标题",
+          "小红书笔记内容",
+          "公众号文章的开头段",
+          "公众号文章的全文",
+          "公众号文章的灵感",
+          "公众号文章的标题",
+          "公众号文章的大纲",
+          "微信朋友圈文案",
+          "微博文案",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "选择语气",
+        "type": "choice",
+        "options": [
+          "正式风格",
+          "有说服力",
+          "专业",
+          "风格幽默",
+          "热情",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "关键词",
+        "type": "body",
+        "example": "周末逛菜市场，挑选当季食材",
+        "limit": 2500
+      },
+      {
+        "name": "结果字数",
+        "type": "number",
+        "limit": 2000
+      }
+    ]
+  },
+  {
+    "key": "meeting_min",
+    "title": "会议纪要",
+    "group": "办公",
+    "number": 61,
+    "fields": [
+      {
+        "name": "总结会议纪要",
+        "type": "body",
+        "example": "周会决定周五试发新版本，小林负责测试，周四提交结果。",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "military_training",
+    "title": "军训总结",
+    "group": "教育",
+    "number": 62,
+    "fields": [
+      {
+        "name": "军训个人总结",
+        "type": "body",
+        "example": "第一次在集体训练中学会配合",
+        "limit": 2500
+      },
+      {
+        "name": "年级",
+        "type": "choice",
+        "options": [
+          "初中生",
+          "高中生",
+          "大学生",
+          "自定义"
+        ],
+        "customMax": 20
+      }
+    ]
+  },
+  {
+    "key": "monthly",
+    "title": "日周月报",
+    "group": "办公",
+    "number": 63,
+    "fields": [
+      {
+        "name": "工作内容",
+        "type": "body",
+        "example": "拜访了四家客户，收集两条需求，下周安排试用",
+        "limit": 2500
+      },
+      {
+        "name": "类型",
+        "type": "choice",
+        "options": [
+          "日报",
+          "周报",
+          "月报",
+          "报告",
+          "述职报告",
+          "自定义"
+        ],
+        "customMax": 20
+      }
+    ]
+  },
+  {
+    "key": "mood_diary",
+    "title": "心情日记",
+    "group": "生活",
+    "number": 64,
+    "fields": [
+      {
+        "name": "日记关键字",
+        "type": "body",
+        "example": "傍晚练习篮球，第一次投中了三分球",
+        "limit": 2500
+      },
+      {
+        "name": "心情状态",
+        "type": "choice",
+        "options": [
+          "开心",
+          "幸福",
+          "兴奋",
+          "难过",
+          "不安",
+          "沮丧",
+          "自定义"
+        ],
+        "customMax": 20
+      }
+    ]
+  },
+  {
+    "key": "movies",
+    "title": "影视解说",
+    "group": "短视频",
+    "number": 65,
+    "fields": [
+      {
+        "name": "影视解说",
+        "type": "body",
+        "example": "一部关于父亲学习拍照的自制纪录片",
+        "limit": 2500
+      },
+      {
+        "name": "选择语气",
+        "type": "choice",
+        "options": [
+          "正式得体",
+          "有说服力",
+          "惊悚悬疑",
+          "幽默风趣",
+          "热情洋溢",
+          "自定义"
+        ],
+        "customMax": 20
+      }
+    ]
+  },
+  {
+    "key": "network_hotspots",
+    "title": "网络热点文案",
+    "group": "自媒体",
+    "number": 66,
+    "fields": [
+      {
+        "name": "网络热点文案",
+        "type": "body",
+        "example": "城市公园试点延长开放时间，素材仅含试点通知",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "news_making",
+    "title": "新闻稿",
+    "group": "自媒体",
+    "number": 67,
+    "fields": [
+      {
+        "name": "写新闻稿",
+        "type": "body",
+        "example": "社区周六举办旧物交换，二十户居民参加",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "notice_tell",
+    "title": "公告",
+    "group": "办公",
+    "number": 68,
+    "fields": [
+      {
+        "name": "公告撰写",
+        "type": "body",
+        "example": "小区公共阅览室本周六暂停开放半天",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "notification",
+    "title": "通知撰写",
+    "group": "办公",
+    "number": 69,
+    "fields": [
+      {
+        "name": "撰写通知",
+        "type": "body",
+        "example": "项目例会改到周三上午十点",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "novel",
+    "title": "小说",
+    "group": "创意",
+    "number": 70,
+    "fields": [
+      {
+        "name": "写小说",
+        "type": "body",
+        "example": "未来的邮递员收到一封来自旧时代的信",
+        "limit": 2500
+      },
+      {
+        "name": "想要的内容",
+        "type": "choice",
+        "options": [
+          "灵感",
+          "标题",
+          "大纲",
+          "正文",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "小说类型",
+        "type": "choice",
+        "options": [
+          "爱情",
+          "悬疑/推理",
+          "冒险",
+          "科幻/奇幻",
+          "历史/传记",
+          "动作/战争",
+          "幽默/喜剧",
+          "都市",
+          "游戏",
+          "体育",
+          "青春/成长",
+          "恐怖",
+          "武侠",
+          "军事",
+          "耽美",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "风格",
+        "type": "choice",
+        "options": [
+          "简洁明了",
+          "叙事复杂",
+          "浪漫主义",
+          "现实主义",
+          "活泼诙谐",
+          "异想天开",
+          "古典主义",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "字数",
+        "type": "number",
+        "limit": 2000
+      }
+    ]
+  },
+  {
+    "key": "novel_outline",
+    "title": "小说大纲生成器",
+    "group": "创意",
+    "number": 71,
+    "fields": [
+      {
+        "name": "生成小说大纲",
+        "type": "body",
+        "example": "一座每天少一条街的城市",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "openai_lyrics",
+    "title": "歌曲填词",
+    "group": "创意",
+    "number": 72,
+    "fields": [
+      {
+        "name": "歌曲填词",
+        "type": "body",
+        "example": "夏夜末班车",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "oral_broad",
+    "title": "带货视频口播稿",
+    "group": "短视频",
+    "number": 73,
+    "fields": [
+      {
+        "name": "产品名称",
+        "type": "body",
+        "example": "轻便折叠伞",
+        "limit": 2500
+      },
+      {
+        "name": "产品功效",
+        "type": "text",
+        "limit": 1000
+      },
+      {
+        "name": "产品特点",
+        "type": "text",
+        "limit": 1000
+      }
+    ]
+  },
+  {
+    "key": "parenting",
+    "title": "母婴育儿",
+    "group": "生活",
+    "number": 74,
+    "fields": [
+      {
+        "name": "小红书母婴育儿类笔记",
+        "type": "body",
+        "example": "整理亲子阅读角，让孩子自己选绘本",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "patent",
+    "title": "专利技术大纲",
+    "group": "办公",
+    "number": 75,
+    "fields": [
+      {
+        "name": "发明专利技术交底书",
+        "type": "body",
+        "example": "模块化折叠书桌，使用可替换的支撑件",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "personal_intro",
+    "title": "个人介绍",
+    "group": "自媒体",
+    "number": 76,
+    "fields": [
+      {
+        "name": "个人介绍关键词",
+        "type": "body",
+        "example": "社区摄影师，专拍邻里和日常",
+        "limit": 2500
+      },
+      {
+        "name": "社交平台",
+        "type": "choice",
+        "options": [
+          "小红书",
+          "抖音",
+          "快手",
+          "交友网站",
+          "自定义"
+        ],
+        "customMax": 20
+      }
+    ]
+  },
+  {
+    "key": "plan",
+    "title": "活动计划",
+    "group": "办公",
+    "number": 77,
+    "fields": [
+      {
+        "name": "活动主题",
+        "type": "body",
+        "example": "二年级农场研学",
+        "limit": 2500
+      },
+      {
+        "name": "活动周期",
+        "type": "text",
+        "limit": 1000
+      }
+    ]
+  },
+  {
+    "key": "plot_design",
+    "title": "短视频剧情设计",
+    "group": "短视频",
+    "number": 78,
+    "fields": [
+      {
+        "name": "短视频剧情设计",
+        "type": "body",
+        "example": "游客误把本地人带进自己设计的城市路线",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "poetry",
+    "title": "诗歌",
+    "group": "创意",
+    "number": 79,
+    "fields": [
+      {
+        "name": "诗歌主题",
+        "type": "body",
+        "example": "雨后田园",
+        "limit": 2500
+      },
+      {
+        "name": "诗歌内容类型",
+        "type": "choice",
+        "options": [
+          "古体诗",
+          "边塞诗",
+          "送别诗",
+          "咏物诗",
+          "抒情诗",
+          "叙事诗",
+          "爱情诗",
+          "散文诗",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "诗歌形式",
+        "type": "choice",
+        "options": [
+          "五言律诗",
+          "五言绝句",
+          "七言律诗",
+          "七言绝句",
+          "楚辞",
+          "乐府诗",
+          "杂言",
+          "藏头诗",
+          "自定义"
+        ],
+        "customMax": 20
+      }
+    ]
+  },
+  {
+    "key": "polishing",
+    "title": "文本润色",
+    "group": "写作",
+    "number": 80,
+    "fields": [
+      {
+        "name": "润色文本内容",
+        "type": "body",
+        "example": "春天来了，小区门口那棵树，很快地就又变绿了。",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "post_read",
+    "title": "读后感",
+    "group": "教育",
+    "number": 81,
+    "fields": [
+      {
+        "name": "请帮我写",
+        "type": "body",
+        "example": "《小王子》里关于陪伴的段落",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "pptout",
+    "title": "PPT大纲",
+    "group": "办公",
+    "number": 82,
+    "fields": [
+      {
+        "name": "撰写PPT目录大纲",
+        "type": "body",
+        "example": "社区书店的数字化改造计划",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "product_copy",
+    "title": "产品文案",
+    "group": "电商",
+    "number": 83,
+    "fields": [
+      {
+        "name": "产品关键字",
+        "type": "body",
+        "example": "旅行收纳袋，透明分区，能挂在门后",
+        "limit": 2500
+      },
+      {
+        "name": "文案语气",
+        "type": "choice",
+        "options": [
+          "专业",
+          "友好",
+          "功能",
+          "故事",
+          "比较",
+          "自定义"
+        ],
+        "customMax": 20
+      }
+    ]
+  },
+  {
+    "key": "product_head",
+    "title": "商品标题生成",
+    "group": "电商",
+    "number": 84,
+    "fields": [
+      {
+        "name": "商品名称",
+        "type": "body",
+        "example": "可折叠的实木餐椅",
+        "limit": 2500
+      },
+      {
+        "name": "电商平台",
+        "type": "choice",
+        "options": [
+          "淘宝",
+          "京东",
+          "抖音",
+          "拼多多",
+          "快手",
+          "自定义"
+        ],
+        "customMax": 20
+      }
+    ]
+  },
+  {
+    "key": "product_highlights",
+    "title": "产品要点",
+    "group": "电商",
+    "number": 85,
+    "fields": [
+      {
+        "name": "产品名称",
+        "type": "body",
+        "example": "通勤双肩包，带有独立电脑隔层",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "project",
+    "title": "项目时间表",
+    "group": "办公",
+    "number": 86,
+    "fields": [
+      {
+        "name": "项目时间表模版",
+        "type": "body",
+        "example": "六周内上线一个阅读打卡小程序",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "promotion_plan",
+    "title": "推广方案",
+    "group": "营销",
+    "number": 87,
+    "fields": [
+      {
+        "name": "写推广方案",
+        "type": "body",
+        "example": "为社区面包店做一个月的新品推广",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "proofread",
+    "title": "校对",
+    "group": "写作",
+    "number": 88,
+    "fields": [
+      {
+        "name": "校对文章",
+        "type": "body",
+        "example": "我们将在明天在图书管举行新书分享会。",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "propaganda",
+    "title": "宣传文案",
+    "group": "营销",
+    "number": 89,
+    "fields": [
+      {
+        "name": "宣传文案",
+        "type": "body",
+        "example": "书店门口的周末故事会海报",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "prose",
+    "title": "散文",
+    "group": "创意",
+    "number": 90,
+    "fields": [
+      {
+        "name": "写散文",
+        "type": "body",
+        "example": "下雨天的菜市场",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "question_ans",
+    "title": "知乎问答",
+    "group": "自媒体",
+    "number": 91,
+    "fields": [
+      {
+        "name": "知乎问答关键词",
+        "type": "body",
+        "example": "普通人怎样坚持每周阅读一本书",
+        "limit": 2500
+      },
+      {
+        "name": "想要的内容",
+        "type": "choice",
+        "options": [
+          "回答",
+          "回复",
+          "问题",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "媒体类型",
+        "type": "choice",
+        "options": [
+          "知乎",
+          "百度",
+          "论坛",
+          "小红书",
+          "抖音",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "风格",
+        "type": "choice",
+        "options": [
+          "正式",
+          "专业",
+          "说服力",
+          "幽默",
+          "热情",
+          "震惊",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "字数",
+        "type": "number",
+        "limit": 2000
+      }
+    ]
+  },
+  {
+    "key": "recruit",
+    "title": "招聘公告",
+    "group": "办公",
+    "number": 92,
+    "fields": [
+      {
+        "name": "撰写招聘需求",
+        "type": "body",
+        "example": "招聘周末咖啡师，需要有基础拉花经验",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "rectification_report",
+    "title": "整改报告",
+    "group": "办公",
+    "number": 93,
+    "fields": [
+      {
+        "name": "撰写整改报告",
+        "type": "body",
+        "example": "门店交接记录不全，拟引入交接检查表",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "red_marketing",
+    "title": "小红书营销文案",
+    "group": "自媒体",
+    "number": 94,
+    "fields": [
+      {
+        "name": "小红书营销文案",
+        "type": "body",
+        "example": "阳台种菜工具组合，适合新手",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "red_recommend",
+    "title": "小红书种草",
+    "group": "自媒体",
+    "number": 95,
+    "fields": [
+      {
+        "name": "主题/关键词",
+        "type": "body",
+        "example": "适合通勤的便当盒",
+        "limit": 2500
+      },
+      {
+        "name": "想要类型",
+        "type": "choice",
+        "options": [
+          "小红书种草",
+          "百科问答",
+          "新媒体写作",
+          "知乎文案",
+          "朋友圈文案",
+          "网抑云风格",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "撰写风格",
+        "type": "choice",
+        "options": [
+          "正式",
+          "简洁",
+          "专业",
+          "说服力",
+          "热情",
+          "震惊",
+          "幽默",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "字数",
+        "type": "number",
+        "limit": 2000
+      }
+    ]
+  },
+  {
+    "key": "red_shop_brief",
+    "title": "小红书店铺简介",
+    "group": "电商",
+    "number": 96,
+    "fields": [
+      {
+        "name": "设计小红书店铺简介",
+        "type": "body",
+        "example": "青叶纸品，主营手工装帧笔记本",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "reply_evaluate",
+    "title": "回复评论",
+    "group": "办公",
+    "number": 97,
+    "fields": [
+      {
+        "name": "评价语",
+        "type": "body",
+        "example": "味道不错，希望上菜可以快一点",
+        "limit": 2500
+      },
+      {
+        "name": "回复角色",
+        "type": "text",
+        "limit": 1000
+      }
+    ]
+  },
+  {
+    "key": "replyto",
+    "title": "回复老板",
+    "group": "办公",
+    "number": 98,
+    "fields": [
+      {
+        "name": "回复老板提问",
+        "type": "body",
+        "example": "主管来问招聘会进展",
+        "limit": 2500
+      },
+      {
+        "name": "回复内容关键词",
+        "type": "text",
+        "limit": 1000
+      },
+      {
+        "name": "回复方式",
+        "type": "choice",
+        "options": [
+          "微信",
+          "钉钉",
+          "邮箱",
+          "自定义"
+        ],
+        "customMax": 20
+      }
+    ]
+  },
+  {
+    "key": "reports",
+    "title": "报告撰写",
+    "group": "办公",
+    "number": 99,
+    "fields": [
+      {
+        "name": "报告名称和要求",
+        "type": "body",
+        "example": "仓库盘点报告，三件商品数量不符",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "report_work",
+    "title": "述职报告",
+    "group": "办公",
+    "number": 100,
+    "fields": [
+      {
+        "name": "编写述职报告",
+        "type": "body",
+        "example": "门店运营主管，改进了交班流程",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "rest_dp",
+    "title": "餐厅点评",
+    "group": "生活",
+    "number": 101,
+    "fields": [
+      {
+        "name": "餐厅名称/类型",
+        "type": "body",
+        "example": "巷口自助火锅店",
+        "limit": 2500
+      },
+      {
+        "name": "评论类型",
+        "type": "choice",
+        "options": [
+          "好评",
+          "中评",
+          "差评",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "评价语气",
+        "type": "choice",
+        "options": [
+          "夸张",
+          "简洁",
+          "震惊",
+          "故事",
+          "吐槽",
+          "正常",
+          "阴阳",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "餐厅特点",
+        "type": "text",
+        "limit": 1000
+      },
+      {
+        "name": "字数",
+        "type": "number",
+        "limit": 2000
+      }
+    ]
+  },
+  {
+    "key": "resume_opt",
+    "title": "简历润色",
+    "group": "办公",
+    "number": 102,
+    "fields": [
+      {
+        "name": "简历润色",
+        "type": "body",
+        "example": "担任项目经理，负责跨团队跟进新版发布",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "rewrites",
+    "title": "改写文章",
+    "group": "写作",
+    "number": 103,
+    "fields": [
+      {
+        "name": "改写文章内容",
+        "type": "body",
+        "example": "每天傍晚她都到河边喂鸟，今天有一只落在了她手上。",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "rewrites_wenan",
+    "title": "文案改写（伪原创）",
+    "group": "写作",
+    "number": 104,
+    "fields": [
+      {
+        "name": "输入或粘贴需要改写的文案",
+        "type": "body",
+        "example": "每台旧相机都记录过一段生活，修好它，像把时间重新接了起来。",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "salted_fish",
+    "title": "闲鱼宝贝文案",
+    "group": "电商",
+    "number": 105,
+    "fields": [
+      {
+        "name": "闲鱼宝贝文案",
+        "type": "body",
+        "example": "转让一台自用胶片相机，机身边缘有划痕",
+        "limit": 2500
+      },
+      {
+        "name": "宝贝磨损程度",
+        "type": "choice",
+        "options": [
+          "99成新",
+          "略有磨损",
+          "7成新",
+          "5成新",
+          "自定义"
+        ],
+        "customMax": 20
+      }
+    ]
+  },
+  {
+    "key": "scenic_spot",
+    "title": "景点打卡",
+    "group": "旅行",
+    "number": 106,
+    "fields": [
+      {
+        "name": "景点打卡文案",
+        "type": "body",
+        "example": "成都的街头茶馆",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "schedule",
+    "title": "活动日程",
+    "group": "办公",
+    "number": 107,
+    "fields": [
+      {
+        "name": "日程主题/关键词",
+        "type": "body",
+        "example": "供应商考察与样品验收",
+        "limit": 2500
+      },
+      {
+        "name": "周期时间",
+        "type": "text",
+        "limit": 1000
+      }
+    ]
+  },
+  {
+    "key": "script",
+    "title": "脚本大纲",
+    "group": "短视频",
+    "number": 108,
+    "fields": [
+      {
+        "name": "拍摄主题",
+        "type": "body",
+        "example": "把一张旧照片带回原地",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "self_introduction",
+    "title": "相亲自我介绍",
+    "group": "生活",
+    "number": 109,
+    "fields": [
+      {
+        "name": "您的情况",
+        "type": "body",
+        "example": "喜欢阅读、爬山和做家常饭，想认识同样爱旅行的人",
+        "limit": 2500
+      },
+      {
+        "name": "字数",
+        "type": "number",
+        "limit": 2000
+      }
+    ]
+  },
+  {
+    "key": "sell_point",
+    "title": "卖点罗列",
+    "group": "电商",
+    "number": 110,
+    "fields": [
+      {
+        "name": "产品名称",
+        "type": "body",
+        "example": "保温饭盒，双层分区可拆洗",
+        "limit": 2500
+      },
+      {
+        "name": "字数",
+        "type": "number",
+        "limit": 2000
+      }
+    ]
+  },
+  {
+    "key": "send_bless",
+    "title": "送祝福",
+    "group": "生活",
+    "number": 111,
+    "fields": [
+      {
+        "name": "祝福人物",
+        "type": "body",
+        "example": "教我写字的老师",
+        "limit": 2500
+      },
+      {
+        "name": "节日选择",
+        "type": "choice",
+        "options": [
+          "春节",
+          "七夕",
+          "元宵节",
+          "中秋节",
+          "情人节",
+          "儿童节",
+          "父亲节",
+          "母亲节",
+          "圣诞节",
+          "教师节",
+          "护士节",
+          "青年节",
+          "毕业礼",
+          "成人",
+          "国庆节",
+          "自定义"
+        ],
+        "customMax": 20
+      }
+    ]
+  },
+  {
+    "key": "sequel",
+    "title": "续写",
+    "group": "创意",
+    "number": 112,
+    "fields": [
+      {
+        "name": "续写文章",
+        "type": "body",
+        "example": "下班回家，我发现门口有一张明天才会寄出的明信片。",
+        "limit": 2500
+      },
+      {
+        "name": "字数",
+        "type": "number",
+        "limit": 2000
+      }
+    ]
+  },
+  {
+    "key": "sequel_ai",
+    "title": "段落续写",
+    "group": "写作",
+    "number": 113,
+    "fields": [
+      {
+        "name": "续写文案内容",
+        "type": "body",
+        "example": "图书馆搬走那天，所有人都借回了一本书。",
+        "limit": 2500
+      },
+      {
+        "name": "续写字数",
+        "type": "number",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "size_estimation",
+    "title": "市场规模分析",
+    "group": "营销",
+    "number": 114,
+    "fields": [
+      {
+        "name": "市场规模分析报告",
+        "type": "body",
+        "example": "城市共享自习室",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "slogan",
+    "title": "Slogan生成器",
+    "group": "营销",
+    "number": 115,
+    "fields": [
+      {
+        "name": "生成Slogan",
+        "type": "body",
+        "example": "凌晨也营业的街角面包房",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "sloganguang",
+    "title": "广告语",
+    "group": "营销",
+    "number": 116,
+    "fields": [
+      {
+        "name": "广告信息",
+        "type": "body",
+        "example": "轻便旅行茶具",
+        "limit": 2500
+      },
+      {
+        "name": "商品类型",
+        "type": "choice",
+        "options": [
+          "食品饮料类",
+          "数码产品类",
+          "服装鞋码类",
+          "美容护肤类",
+          "文体娱乐类",
+          "办公用品类",
+          "家具用品类",
+          "家庭五金类",
+          "高端消费品",
+          "自定义"
+        ],
+        "customMax": 20
+      }
+    ]
+  },
+  {
+    "key": "speech_draft",
+    "title": "发言稿",
+    "group": "办公",
+    "number": 117,
+    "fields": [
+      {
+        "name": "发言场合",
+        "type": "body",
+        "example": "新店开业答谢会",
+        "limit": 2500
+      },
+      {
+        "name": "语言",
+        "type": "choice",
+        "options": [
+          "中文",
+          "英文",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "内容描述/关键词",
+        "type": "text",
+        "limit": 1000
+      },
+      {
+        "name": "结果字数",
+        "type": "number",
+        "limit": 2000
+      }
+    ]
+  },
+  {
+    "key": "speech_script",
+    "title": "演讲稿",
+    "group": "办公",
+    "number": 118,
+    "fields": [
+      {
+        "name": "生成一篇演讲稿",
+        "type": "body",
+        "example": "毕业之后如何面对不确定",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "sp_inspiration",
+    "title": "短视频分镜灵感",
+    "group": "短视频",
+    "number": 119,
+    "fields": [
+      {
+        "name": "短视频分镜灵感",
+        "type": "body",
+        "example": "全家人第一次露营",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "star_sign",
+    "title": "星座大师",
+    "group": "生活",
+    "number": 120,
+    "fields": [
+      {
+        "name": "星座分析",
+        "type": "body",
+        "example": "水瓶座",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "storiette",
+    "title": "睡前故事",
+    "group": "创意",
+    "number": 121,
+    "fields": [
+      {
+        "name": "睡前小故事",
+        "type": "body",
+        "example": "小鸭和小鸡寻找星星",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "study",
+    "title": "行业研究方式",
+    "group": "营销",
+    "number": 122,
+    "fields": [
+      {
+        "name": "生成行业研究方式",
+        "type": "body",
+        "example": "城市早餐店",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "study_plan",
+    "title": "学习计划",
+    "group": "教育",
+    "number": 123,
+    "fields": [
+      {
+        "name": "学习计划描述",
+        "type": "body",
+        "example": "期末第一轮复习",
+        "limit": 2500
+      },
+      {
+        "name": "教育阶段",
+        "type": "choice",
+        "options": [
+          "学前教育",
+          "小学",
+          "初中",
+          "高中",
+          "大学",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "科目",
+        "type": "choice",
+        "options": [
+          "语文",
+          "数学",
+          "英语",
+          "地理",
+          "化学",
+          "生物",
+          "历史",
+          "政治",
+          "物理",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "学习周期(天)",
+        "type": "number",
+        "limit": 365
+      }
+    ]
+  },
+  {
+    "key": "summarize",
+    "title": "写总结",
+    "group": "办公",
+    "number": 124,
+    "fields": [
+      {
+        "name": "写总结",
+        "type": "body",
+        "example": "举办了三期社区写作课，收到了十份反馈",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "summary",
+    "title": "文本摘要",
+    "group": "写作",
+    "number": 125,
+    "fields": [
+      {
+        "name": "文本摘要",
+        "type": "body",
+        "example": "旧仓库改成图书室，周末由志愿者开放，第一批藏书来自居民捐赠。",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "swot",
+    "title": "SWOT分析",
+    "group": "营销",
+    "number": 126,
+    "fields": [
+      {
+        "name": "撰写SWOT分析报告",
+        "type": "body",
+        "example": "社区共享厨房",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "takinginter",
+    "title": "考公面试题",
+    "group": "教育",
+    "number": 127,
+    "fields": [
+      {
+        "name": "公务员考试面试题目",
+        "type": "body",
+        "example": "如何协调社区停车位共享引发的矛盾",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "teacher",
+    "title": "教师评语生成",
+    "group": "教育",
+    "number": 128,
+    "fields": [
+      {
+        "name": "学生评语定制生成",
+        "type": "body",
+        "example": "同学积极发言，偶尔忘带作业",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "teaching",
+    "title": "教学活动策划",
+    "group": "教育",
+    "number": 129,
+    "fields": [
+      {
+        "name": "教学活动策划",
+        "type": "body",
+        "example": "用纸片拼图讲勾股定理",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "ten_year_late",
+    "title": "十年后苏醒的我",
+    "group": "创意",
+    "number": 130,
+    "fields": [
+      {
+        "name": "扩写十年后苏醒的我",
+        "type": "body",
+        "example": "醒来后，家乡把所有停车场种成了森林",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "thesis_headline",
+    "title": "论文开题报告",
+    "group": "教育",
+    "number": 131,
+    "fields": [
+      {
+        "name": "生成论文开题报告",
+        "type": "body",
+        "example": "社区公共阅读空间对居民交往的影响",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "thesis_outline",
+    "title": "论文大纲生成",
+    "group": "教育",
+    "number": 132,
+    "fields": [
+      {
+        "name": "生成论文大纲",
+        "type": "body",
+        "example": "旅行散文中的空间叙事",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "title_seo",
+    "title": "标题优化",
+    "group": "自媒体",
+    "number": 133,
+    "fields": [
+      {
+        "name": "优化标题",
+        "type": "body",
+        "example": "我用一周整理了家里十年的照片",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "topic_entry",
+    "title": "话题切入",
+    "group": "自媒体",
+    "number": 134,
+    "fields": [
+      {
+        "name": "分析话题并提供切入点",
+        "type": "body",
+        "example": "怎么从钓鱼切入运动训练",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "tourism_method",
+    "title": "旅游攻略",
+    "group": "旅行",
+    "number": 135,
+    "fields": [
+      {
+        "name": "旅行目的地",
+        "type": "body",
+        "example": "重庆",
+        "limit": 2500
+      },
+      {
+        "name": "周期",
+        "type": "text",
+        "limit": 1000
+      },
+      {
+        "name": "关键词",
+        "type": "text",
+        "limit": 1000
+      }
+    ]
+  },
+  {
+    "key": "translate",
+    "title": "翻译",
+    "group": "写作",
+    "number": 136,
+    "fields": [
+      {
+        "name": "翻译文章",
+        "type": "body",
+        "example": "We watched the sunrise from the old bridge.",
+        "limit": 2500
+      },
+      {
+        "name": "语言",
+        "type": "choice",
+        "options": [
+          "中文",
+          "英文",
+          "韩文",
+          "瑞典语",
+          "阿拉伯语",
+          "泰语",
+          "法语",
+          "俄罗斯语",
+          "自定义"
+        ],
+        "customMax": 20
+      }
+    ]
+  },
+  {
+    "key": "universal",
+    "title": "全能模板",
+    "group": "写作",
+    "number": 137,
+    "fields": [
+      {
+        "name": "请帮我写",
+        "type": "body",
+        "example": "写一份社区书展的志愿者招募启事",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "write_universal",
+    "title": "智能写作",
+    "group": "写作",
+    "number": 138,
+    "fields": [
+      {
+        "name": "请帮我写",
+        "type": "body",
+        "example": "给在外地工作的朋友写一封春日来信",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "video_commentary",
+    "title": "抖音影视解说文案",
+    "group": "短视频",
+    "number": 139,
+    "fields": [
+      {
+        "name": "短视频解说文案",
+        "type": "body",
+        "example": "原创微电影，父子一起修复一台老收音机",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "video_sctipt",
+    "title": "视频脚本",
+    "group": "短视频",
+    "number": 140,
+    "fields": [
+      {
+        "name": "主题/关键词",
+        "type": "body",
+        "example": "周末乘火车去海边，傍晚回来",
+        "limit": 2500
+      },
+      {
+        "name": "想要内容",
+        "type": "choice",
+        "options": [
+          "视频脚本",
+          "带货文案",
+          "脚本大纲",
+          "口播稿",
+          "短视频介绍",
+          "短视频标题",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "风格",
+        "type": "choice",
+        "options": [
+          "正式",
+          "简洁",
+          "专业",
+          "说服力",
+          "热情",
+          "正常",
+          "幽默",
+          "自定义"
+        ],
+        "customMax": 20
+      }
+    ]
+  },
+  {
+    "key": "wananchi_author",
+    "title": "公众号全能写作",
+    "group": "自媒体",
+    "number": 141,
+    "fields": [
+      {
+        "name": "公众号内容主题",
+        "type": "body",
+        "example": "山间徒步的轻量装备清单",
+        "limit": 2500
+      },
+      {
+        "name": "创作类型",
+        "type": "choice",
+        "options": [
+          "产品推广",
+          "企业宣传",
+          "知识分享",
+          "行业解读",
+          "新闻解读",
+          "教育培训",
+          "旅游攻略",
+          "健康生活",
+          "文化艺术",
+          "产品营销",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "内容描述",
+        "type": "text",
+        "limit": 1000
+      },
+      {
+        "name": "内容关键词",
+        "type": "text",
+        "limit": 1000
+      },
+      {
+        "name": "内容要求",
+        "type": "text",
+        "limit": 1000
+      },
+      {
+        "name": "写作风格",
+        "type": "choice",
+        "options": [
+          "正常",
+          "亲切",
+          "讽刺",
+          "热情",
+          "挖苦",
+          "鼓励",
+          "共情",
+          "质疑",
+          "说服",
+          "幽默",
+          "深沉",
+          "深情",
+          "崇敬",
+          "自定义"
+        ],
+        "customMax": 20
+      }
+    ]
+  },
+  {
+    "key": "wananchi_title",
+    "title": "公众号标题",
+    "group": "自媒体",
+    "number": 142,
+    "fields": [
+      {
+        "name": "标题关键词",
+        "type": "body",
+        "example": "小镇的最后一间修鞋铺",
+        "limit": 2500
+      },
+      {
+        "name": "标题风格",
+        "type": "choice",
+        "options": [
+          "正常",
+          "愉快",
+          "真诚",
+          "讽刺",
+          "幽默",
+          "激动",
+          "质疑",
+          "建议",
+          "严肃",
+          "轻松",
+          "崇敬",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "生成数量",
+        "type": "number",
+        "limit": 10
+      }
+    ]
+  },
+  {
+    "key": "website",
+    "title": "网站",
+    "group": "营销",
+    "number": 143,
+    "fields": [
+      {
+        "name": "公司名称/产品名称",
+        "type": "body",
+        "example": "给小型手工家具厂设计官网文字",
+        "limit": 2500
+      },
+      {
+        "name": "产品描述/关键词",
+        "type": "text",
+        "limit": 1000
+      },
+      {
+        "name": "想要的内容",
+        "type": "choice",
+        "options": [
+          "网页大标题",
+          "网页副标题",
+          "公司背景",
+          "产品核心价值",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "风格",
+        "type": "choice",
+        "options": [
+          "正式",
+          "专业",
+          "幽默",
+          "热情",
+          "说服力",
+          "自定义"
+        ],
+        "customMax": 20
+      },
+      {
+        "name": "语言",
+        "type": "choice",
+        "options": [
+          "中文",
+          "英文",
+          "自定义"
+        ],
+        "customMax": 20
+      }
+    ]
+  },
+  {
+    "key": "weight_loss",
+    "title": "减肥计划",
+    "group": "生活",
+    "number": 144,
+    "fields": [
+      {
+        "name": "减肥目标",
+        "type": "body",
+        "example": "想改善体能并维持健康体重",
+        "limit": 2500
+      },
+      {
+        "name": "年龄",
+        "type": "number",
+        "limit": 120
+      },
+      {
+        "name": "性别",
+        "type": "choice",
+        "options": [
+          "男",
+          "女"
+        ]
+      },
+      {
+        "name": "身高（CM）",
+        "type": "number",
+        "limit": 250
+      },
+      {
+        "name": "当前体重（KG）",
+        "type": "number",
+        "limit": 500
+      },
+      {
+        "name": "目标体重（KG）",
+        "type": "number",
+        "limit": 500
+      }
+    ]
+  },
+  {
+    "key": "we_media",
+    "title": "全民皆可自媒体",
+    "group": "短视频",
+    "number": 145,
+    "fields": [
+      {
+        "name": "自媒体脚本创作",
+        "type": "body",
+        "example": "程序员的一天，从早上煮咖啡开始",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "workplan",
+    "title": "工作计划",
+    "group": "办公",
+    "number": 146,
+    "fields": [
+      {
+        "name": "工作计划撰写",
+        "type": "body",
+        "example": "下月上线社区分享功能",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "work_report",
+    "title": "工作汇报",
+    "group": "办公",
+    "number": 147,
+    "fields": [
+      {
+        "name": "工作汇报内容",
+        "type": "body",
+        "example": "整理了三十条反馈，已经交给研发团队排期",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "write_plan",
+    "title": "写方案",
+    "group": "办公",
+    "number": 148,
+    "fields": [
+      {
+        "name": "写方案",
+        "type": "body",
+        "example": "给街区旧书店策划一个雨天读书节",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "write_reflect",
+    "title": "写心得",
+    "group": "写作",
+    "number": 149,
+    "fields": [
+      {
+        "name": "写心得",
+        "type": "body",
+        "example": "第一次主持小区居民议事会",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "write_speech",
+    "title": "写稿件",
+    "group": "写作",
+    "number": 150,
+    "fields": [
+      {
+        "name": "写稿件",
+        "type": "body",
+        "example": "为校园广播站写一篇招募新成员的稿件",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "write_story",
+    "title": "写故事",
+    "group": "创意",
+    "number": 151,
+    "fields": [
+      {
+        "name": "写故事",
+        "type": "body",
+        "example": "雨水把小镇的地图冲成了一张藏宝图",
+        "limit": 2500
+      }
+    ]
+  },
+  {
+    "key": "year_end_summary",
+    "title": "年终总结",
+    "group": "办公",
+    "number": 152,
+    "fields": [
+      {
+        "name": "年终总结报告",
+        "type": "body",
+        "example": "今年完成两次产品迭代，建立客户回访表，计划加强新人培训",
+        "limit": 2500
+      }
+    ]
+  }
+]

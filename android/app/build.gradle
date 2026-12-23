@@ -1,0 +1,87 @@
+plugins {
+    id 'com.android.application'
+    id 'com.chaquo.python'
+}
+
+def webFiles = layout.buildDirectory.dir('generated/website')
+def privateArt = providers.environmentVariable('WENAN_SUPPORT_ASSETS').orNull
+def copyWeb = tasks.register('copyStudioWeb', Sync) {
+    from rootProject.file('../web')
+    include 'index.html', 'actions.js', 'account.js', 'core.js', 'icons.js', 'pages.js',
+            'style.css', 'sunrise.svg', 'catalog.json', 'materials.json', 'platforms.json', 'migration.js', 'dictation.js', 'capture.js', 'phone.js'
+    // Only the release owner may opt in to supplying separate, local artwork.
+    if (privateArt) {
+        ['sponsor-wechat.png','sponsor-alipay.jpg'].each { art ->
+            def fileToBundle = new File(privateArt, art)
+            if (!fileToBundle.isFile()) throw new GradleException("Missing local artwork: " + art)
+        }
+        include 'sponsor-wechat.png','sponsor-alipay.jpg'
+        from(privateArt) {
+            include 'sponsor-wechat.png','sponsor-alipay.jpg'
+        }
+    }
+    from('libs') {
+        include 'yt_dlp-2026.12.12-py3-none-any.whl'
+        into 'public_media'
+    }
+    into webFiles
+}
+android {
+    namespace 'studio.youguang.wenan'
+    compileSdk 35
+    defaultConfig {
+        applicationId "studio.youguang.wenan"
+        minSdk 26
+        targetSdk 35
+        versionCode 9
+        versionName "2.1.2"
+        ndk { abiFilters 'arm64-v8a', 'x86_64' }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            debuggable false
+        }
+    }
+    sourceSets.main.assets.srcDir(webFiles)
+    sourceSets.main.assets.srcDir(file('../../backend/lexicon'))
+    packaging {
+        jniLibs { useLegacyPackaging = true }
+        resources { excludes += ['META-INF/DEPENDENCIES','META-INF/versions/9/OSGI-INF/MANIFEST.MF'] }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    lint {
+        abortOnError true
+        checkReleaseBuilds true
+        htmlReport true
+        textReport true
+        textOutput file('build/reports/lint-output.txt')
+    }
+}
+tasks.named('preBuild').configure { dependsOn(copyWeb) }
+chaquopy {
+    defaultConfig {
+        version = "3.13"
+        pyc {
+            src = false
+            pip = false
+            stdlib = false
+        }
+    }
+    sourceSets {
+        getByName("main") {
+            srcDir("../../backend/public_media")
+            exclude("**/__pycache__/**")
+        }
+    }
+}
+dependencies {
+    implementation fileTree(dir:'libs', include:['*.jar','*.aar'])
+    implementation 'org.jetbrains.kotlin:kotlin-stdlib:2.1.0'
+    implementation 'androidx.exifinterface:exifinterface:1.4.2'
+    implementation 'com.google.mlkit:text-recognition-chinese:16.0.1'
+    implementation 'com.tom-roush:pdfbox-android:2.0.27.0'
+}

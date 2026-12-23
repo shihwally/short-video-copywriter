@@ -51,3 +51,10 @@ web/sponsor-*
 local-assets/
 private/
 *.aab
+
+# Restored by tools/fetch_android.py from checksum-pinned upstreams or the official APK
+/android/app/libs/*.whl
+/android/app/libs/*.aar
+/android/app/src/main/jniLibs/**/libwenan_llm.so
+.venv/
+venv/

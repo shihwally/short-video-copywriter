@@ -1,0 +1,277 @@
+{
+  "简体中文": {
+    "code": "zh",
+    "locale": "Simplified Chinese (简体中文)",
+    "script": "[一-鿿]"
+  },
+  "繁体中文": {
+    "code": "zh_Hant",
+    "locale": "Traditional Chinese (繁體中文)",
+    "script": "[一-鿿]"
+  },
+  "英语": {
+    "code": "en",
+    "locale": "English (English)",
+    "script": "[A-Za-zÀ-ɏ]"
+  },
+  "日语": {
+    "code": "ja",
+    "locale": "Japanese (日本語)",
+    "script": "[ぁ-ヿ一-鿿]"
+  },
+  "韩语": {
+    "code": "ko",
+    "locale": "Korean (한국어)",
+    "script": "[가-힣]"
+  },
+  "法语": {
+    "code": "fr",
+    "locale": "French (français)",
+    "script": "[A-Za-zÀ-ɏ]"
+  },
+  "德语": {
+    "code": "de",
+    "locale": "German (Deutsch)",
+    "script": "[A-Za-zÀ-ɏ]"
+  },
+  "西班牙语": {
+    "code": "es",
+    "locale": "Spanish (español)",
+    "script": "[A-Za-zÀ-ɏ]"
+  },
+  "葡萄牙语": {
+    "code": "pt",
+    "locale": "Portuguese (português)",
+    "script": "[A-Za-zÀ-ɏ]"
+  },
+  "俄语": {
+    "code": "ru",
+    "locale": "Russian (русский)",
+    "script": "[Ѐ-ԯ]"
+  },
+  "阿拉伯语": {
+    "code": "ar",
+    "locale": "Arabic (العربية)",
+    "script": "[؀-ۿ]"
+  },
+  "意大利语": {
+    "code": "it",
+    "locale": "Italian (italiano)",
+    "script": "[A-Za-zÀ-ɏ]"
+  },
+  "泰语": {
+    "code": "th",
+    "locale": "Thai (ภาษาไทย)",
+    "script": "[ก-๛]"
+  },
+  "越南语": {
+    "code": "vi",
+    "locale": "Vietnamese (Tiếng Việt)",
+    "script": "[A-Za-zÀ-ɏ]"
+  },
+  "印度尼西亚语": {
+    "code": "id",
+    "locale": "Indonesian (Bahasa Indonesia)",
+    "script": "[A-Za-zÀ-ɏ]"
+  },
+  "马来语": {
+    "code": "ms",
+    "locale": "Malay (Bahasa Melayu)",
+    "script": "[A-Za-zÀ-ɏ]"
+  },
+  "菲律宾语": {
+    "code": "fil",
+    "locale": "Filipino (Tagalog)",
+    "script": "[A-Za-zÀ-ɏ]"
+  },
+  "缅甸语": {
+    "code": "my",
+    "locale": "Burmese (မြန်မာဘာသာ)",
+    "script": "[က-႟]"
+  },
+  "粤语": {
+    "code": "",
+    "locale": "Cantonese (廣東話)",
+    "script": "[一-鿿]"
+  },
+  "文言文": {
+    "code": "",
+    "locale": "Classical Chinese (文言文)",
+    "script": "[一-鿿]"
+  },
+  "荷兰语": {
+    "code": "nl",
+    "locale": "Dutch (Nederlands)",
+    "script": "[A-Za-zÀ-ɏ]"
+  },
+  "印地语": {
+    "code": "hi",
+    "locale": "Hindi (हिन्दी)",
+    "script": "[ऀ-ॿ]"
+  },
+  "瑞典语": {
+    "code": "sv",
+    "locale": "Swedish (svenska)",
+    "script": "[A-Za-zÀ-ɏ]"
+  },
+  "丹麦语": {
+    "code": "da",
+    "locale": "Danish (dansk)",
+    "script": "[A-Za-zÀ-ɏ]"
+  },
+  "波兰语": {
+    "code": "pl",
+    "locale": "Polish (polski)",
+    "script": "[A-Za-zÀ-ɏ]"
+  },
+  "芬兰语": {
+    "code": "fi",
+    "locale": "Finnish (suomi)",
+    "script": "[A-Za-zÀ-ɏ]"
+  },
+  "捷克语": {
+    "code": "cs",
+    "locale": "Czech (čeština)",
+    "script": "[A-Za-zÀ-ɏ]"
+  },
+  "乌克兰语": {
+    "code": "uk",
+    "locale": "Ukrainian (українська)",
+    "script": "[Ѐ-ԯ]"
+  },
+  "土耳其语": {
+    "code": "tr",
+    "locale": "Turkish (Türkçe)",
+    "script": "[A-Za-zÀ-ɏ]"
+  },
+  "斯瓦希里语": {
+    "code": "sw",
+    "locale": "Swahili (Kiswahili)",
+    "script": "[A-Za-zÀ-ɏ]"
+  },
+  "希腊语": {
+    "code": "el",
+    "locale": "Greek (ελληνικά)",
+    "script": "[Ͱ-Ͽ]"
+  },
+  "匈牙利语": {
+    "code": "hu",
+    "locale": "Hungarian (magyar)",
+    "script": "[A-Za-zÀ-ɏ]"
+  },
+  "冰岛语": {
+    "code": "is",
+    "locale": "Icelandic (íslenska)",
+    "script": "[A-Za-zÀ-ɏ]"
+  },
+  "罗马尼亚语": {
+    "code": "ro",
+    "locale": "Romanian (română)",
+    "script": "[A-Za-zÀ-ɏ]"
+  },
+  "希伯来语": {
+    "code": "he",
+    "locale": "Hebrew (עברית)",
+    "script": "[֐-׿]"
+  },
+  "孟加拉语": {
+    "code": "bn",
+    "locale": "Bengali (বাংলা)",
+    "script": "[ঀ-৿]"
+  },
+  "波斯语": {
+    "code": "fa",
+    "locale": "Persian (فارسی)",
+    "script": "[؀-ۿ]"
+  },
+  "乌尔都语": {
+    "code": "ur",
+    "locale": "Urdu (اردو)",
+    "script": "[؀-ۿ]"
+  },
+  "挪威语": {
+    "code": "no",
+    "locale": "Norwegian (norsk)",
+    "script": "[A-Za-zÀ-ɏ]"
+  },
+  "保加利亚语": {
+    "code": "bg",
+    "locale": "Bulgarian (български)",
+    "script": "[Ѐ-ԯ]"
+  },
+  "尼泊尔语": {
+    "code": "ne",
+    "locale": "Nepali (नेपाली)",
+    "script": "[ऀ-ॿ]"
+  },
+  "高棉语": {
+    "code": "km",
+    "locale": "Khmer (ខ្មែរ)",
+    "script": "[ក-៹]"
+  },
+  "蒙古语": {
+    "code": "mn",
+    "locale": "Mongolian (монгол)",
+    "script": "[Ѐ-ԯ]"
+  },
+  "老挝语": {
+    "code": "lo",
+    "locale": "Lao (ລາວ)",
+    "script": "[ກ-ໟ]"
+  },
+  "克罗地亚语": {
+    "code": "hr",
+    "locale": "Croatian (hrvatski)",
+    "script": "[A-Za-zÀ-ɏ]"
+  },
+  "斯洛伐克语": {
+    "code": "sk",
+    "locale": "Slovak (slovenčina)",
+    "script": "[A-Za-zÀ-ɏ]"
+  },
+  "塞尔维亚语": {
+    "code": "sr",
+    "locale": "Serbian (српски)",
+    "script": "[Ѐ-ԯ]"
+  },
+  "哈萨克语": {
+    "code": "kk",
+    "locale": "Kazakh (қазақша)",
+    "script": "[Ѐ-ԯ]"
+  },
+  "加泰罗尼亚语": {
+    "code": "ca",
+    "locale": "Catalan (català)",
+    "script": "[A-Za-zÀ-ɏ]"
+  },
+  "爱沙尼亚语": {
+    "code": "et",
+    "locale": "Estonian (eesti)",
+    "script": "[A-Za-zÀ-ɏ]"
+  },
+  "乌兹别克语": {
+    "code": "uz",
+    "locale": "Uzbek (oʻzbekcha)",
+    "script": "[A-Za-zÀ-ɏЀ-ԯ]"
+  },
+  "拉脱维亚语": {
+    "code": "lv",
+    "locale": "Latvian (latviešu)",
+    "script": "[A-Za-zÀ-ɏ]"
+  },
+  "立陶宛语": {
+    "code": "lt",
+    "locale": "Lithuanian (lietuvių)",
+    "script": "[A-Za-zÀ-ɏ]"
+  },
+  "拉丁语": {
+    "code": "la",
+    "locale": "Latin (Latina)",
+    "script": "[A-Za-zÀ-ɏ]"
+  },
+  "爱尔兰语": {
+    "code": "ga",
+    "locale": "Irish (Gaeilge)",
+    "script": "[A-Za-zÀ-ɏ]"
+  }
+}
