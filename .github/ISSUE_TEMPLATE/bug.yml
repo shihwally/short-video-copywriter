@@ -1,0 +1,61 @@
+name: '回報 Bug / 报告问题'
+description: '閃退、下載失敗、無法匯出或與預期不同'
+title: '[Bug] '
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感謝分享。這是公開留言，請先遮住個資、私人作品、二維碼、登入資料與帶有憑證的連結。
+        如果同一個問題已經有人回報，直接在對應 Issue 補充即可。
+  - type: input
+    id: version
+    attributes:
+      label: App 版本
+      description: '從「我的 → 关于本 App」查看。無法安裝時請填下載的檔名。'
+      placeholder: '例如 2.1.2'
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 手機型號與 Android 版本
+      placeholder: '例如 vivo X300 Ultra，Android 16。電腦版請填系統及瀏覽器。'
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: 運行模式
+      options:
+        - 手機離線
+        - 自動切換
+        - 電腦加速或電腦網頁
+        - 下載或安裝時就發生
+        - 不確定
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 怎樣重現
+      description: '從哪個頁面開始、點了哪些按鈕？影片問題請附平台、影片時長、格式及是否每次出現，不需要貼私人連結。'
+      placeholder: |
+        1. 打開…
+        2. 選擇…
+        3. 點擊…
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 實際結果與錯誤提示
+      description: 可選擇附上已遮住個資的截圖，請保留錯誤提示文字。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 預期結果
+      placeholder: '例如「想把字幕檔保存到下載資料夾」'
+    validations:
+      required: true

@@ -1,0 +1,24 @@
+name: '使用提問或功能建議 / 留言'
+description: '不確定怎麼操作，或想建議一個功能'
+title: '[留言] '
+body:
+  - type: markdown
+    attributes:
+      value: '可以用繁體或簡體中文留言。所有內容公開，請勿附上私人聯絡方式、帳號、密碼及私密素材。'
+  - type: dropdown
+    id: category
+    attributes:
+      label: 類型
+      options:
+        - 使用提問
+        - 功能建議
+        - 使用心得
+    validations:
+      required: true
+  - type: textarea
+    id: message
+    attributes:
+      label: 想和作者說的話
+      description: '你想完成什麼？目前在哪一步卡住？如方便，可附上版本及使用環境。'
+    validations:
+      required: true
