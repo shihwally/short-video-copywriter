@@ -1,8 +1,10 @@
-# 短視頻文案
+<h1 align="center"><a href="https://pan.baidu.com/s/1zGSc4mtch39snV2l6r18eA?pwd=kj1p">⬇ 短视频文案手机安装 · 百度网盘下载</a></h1>
 
-> 手機安裝檔正在上傳與核對。現在可先閱讀原始碼、使用教學或在 Issues 留言。檔案完成後會出現在 Releases。
+<p align="center"><strong>提取码</strong>　<code>kj1p</code>　·　链接已带提取码。打开后请选择 <strong>.apk</strong> 安装文件。</p>
 
-**免費的 Android 短影音創作工具。** 手機錄一段口播，就能轉成文字、整理成腳本，再匯出字幕。也可以從照片、文件或自己的影片開始。預設使用手機離線模式，無需註冊、購買會員或連接電腦。
+> GitHub 直載版正在上傳及核對。現在可從上方百度網盤下載，網盤版本請以實際檔名為準。
+
+**短視頻文案** 是免費的 Android 短影音創作工具。 手機錄一段口播，就能轉成文字、整理成腳本，再匯出字幕。也可以從照片、文件或自己的影片開始。預設使用手機離線模式，無需註冊、購買會員或連接電腦。
 
 [**查看 Android 發行進度**](https://github.com/shihwally/short-video-copywriter/releases)　·　[完整使用教學](docs/guide.md)　·　[回報 Bug](https://github.com/shihwally/short-video-copywriter/issues/new?template=bug.yml)　·　[給作者留言](https://github.com/shihwally/short-video-copywriter/issues/new?template=question.yml)
 

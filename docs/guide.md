@@ -1,6 +1,10 @@
+<h1 align="center"><a href="https://pan.baidu.com/s/1zGSc4mtch39snV2l6r18eA?pwd=kj1p">⬇ 短视频文案手机安装 · 百度网盘下载</a></h1>
+
+<p align="center"><strong>提取码</strong>　<code>kj1p</code>　·　链接已带提取码。打开后请选择 <strong>.apk</strong> 安装文件。</p>
+
 # 短視頻文案使用指南
 
-> 手機安裝檔正在上傳與核對。現在可先閱讀原始碼、使用教學或在 Issues 留言。檔案完成後會出現在 Releases。
+> GitHub 直載版正在上傳及核對。現在可從上方百度網盤下載，網盤版本請以實際檔名為準。
 
 [回到首頁](../README.md) · [下載 Android 安裝包](https://github.com/shihwally/short-video-copywriter/releases) · [報告 Bug](https://github.com/shihwally/short-video-copywriter/issues/new?template=bug.yml) · [提問或建議](https://github.com/shihwally/short-video-copywriter/issues/new?template=question.yml)
 
