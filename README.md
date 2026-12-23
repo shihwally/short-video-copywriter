@@ -4,11 +4,11 @@
 
 点「提取文件」→「短视频文案手机安装」→「2.1.1」，下载 `短视频文案-手机离线版-2.1.1.apk`。链接已带提取码。
 
-> GitHub 2.1.2 正在上傳與核對。網盤 2.1.1 可直接安裝。若想留言或回報問題，請使用下方的 GitHub 連結。
+[**GitHub 直接下載 2.1.2 APK · 1.92 GB**](https://github.com/shihwally/short-video-copywriter/releases/download/v2.1.2/WenanStudio-2.1.2.apk)　·　內建 2B，可直接翻譯。專用翻譯模型可選裝，App 內有 GitHub 留言入口。**兩個版本選一個安裝即可。**
 
 **短視頻文案** 是免費的 Android 短影音創作工具。手機錄一段口播，就能轉成文字、整理成腳本，再匯出字幕。也可以從照片、文件或自己的影片開始。預設使用手機離線模式，無需註冊、購買會員或連接電腦。
 
-[**查看 Android 發行進度**](https://github.com/shihwally/short-video-copywriter/releases)　·　[完整使用教學](docs/guide.md)　·　[回報 Bug](https://github.com/shihwally/short-video-copywriter/issues/new?template=bug.yml)　·　[給作者留言](https://github.com/shihwally/short-video-copywriter/issues/new?template=question.yml)
+[完整使用教學](docs/guide.md)　·　[回報 Bug](https://github.com/shihwally/short-video-copywriter/issues/new?template=bug.yml)　·　[給作者留言](https://github.com/shihwally/short-video-copywriter/issues/new?template=question.yml)
 
 | 首頁 | 創作 | 影片提取 | 三種運行模式 |
 | :--: | :--: | :--: | :--: |
@@ -16,11 +16,11 @@
 
 ## 第一次安裝 GitHub 2.1.2 版
 
-1. 在 **64 位 Android 8.0 或更新版本**的手機下載 [WenanStudio-2.1.2.apk](https://github.com/shihwally/short-video-copywriter/releases)。約 **1.92 GB**，含 2B 模型與離線資源。建議連 Wi-Fi，先留約 12 GB 可用空間。
+1. 在 **64 位 Android 8.0 或更新版本**的手機下載 [WenanStudio-2.1.2.apk](https://github.com/shihwally/short-video-copywriter/releases/download/v2.1.2/WenanStudio-2.1.2.apk)。約 **1.92 GB**，含 2B 模型與離線資源。建議連 Wi-Fi，先留約 12 GB 可用空間。
 2. 從檔案管理器的「下載」開啟 APK，依系統提示安裝。只要這一個檔案。已有舊版時，請先[備份](docs/guide.md#backup)，再選「更新」，保留原應用程式資料。
 3. 開啟「短视频文案」。看到「手机离线」就可以開始。第一次使用各個模型會花一點時間準備。下載和使用 App 不需要 GitHub 帳號。
 
-[所有發行版本](https://github.com/shihwally/short-video-copywriter/releases) · [檔案校驗值](https://github.com/shihwally/short-video-copywriter/releases) · [安裝和疑難排解](docs/guide.md#install)
+[所有發行版本](https://github.com/shihwally/short-video-copywriter/releases) · [檔案校驗值](https://github.com/shihwally/short-video-copywriter/releases/download/v2.1.2/SHA256SUMS.txt) · [安裝和疑難排解](docs/guide.md#install)
 
 ## 先試一個功能
 

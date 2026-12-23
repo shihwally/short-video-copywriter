@@ -4,11 +4,11 @@
 
 点「提取文件」→「短视频文案手机安装」→「2.1.1」，下载 `短视频文案-手机离线版-2.1.1.apk`。链接已带提取码。
 
-> GitHub 2.1.2 正在上傳與核對。網盤 2.1.1 可直接安裝。若想留言或回報問題，請使用下方的 GitHub 連結。
+**兩個版本選一個安裝即可。** 網盤 2.1.1 內建專用翻譯模型。GitHub 2.1.2 內建 2B，可直接翻譯，也可另行匯入專用模型，並新增 App 內的 GitHub 留言入口。已安裝 2.1.2 的用戶請保留新版。
 
 # 短視頻文案使用指南
 
-[回到首頁](../README.md) · [下載 Android 安裝包](https://github.com/shihwally/short-video-copywriter/releases) · [報告 Bug](https://github.com/shihwally/short-video-copywriter/issues/new?template=bug.yml) · [提問或建議](https://github.com/shihwally/short-video-copywriter/issues/new?template=question.yml)
+[回到首頁](../README.md) · [下載 Android 安裝包](https://github.com/shihwally/short-video-copywriter/releases/download/v2.1.2/WenanStudio-2.1.2.apk) · [報告 Bug](https://github.com/shihwally/short-video-copywriter/issues/new?template=bug.yml) · [提問或建議](https://github.com/shihwally/short-video-copywriter/issues/new?template=question.yml)
 
 手機桌面名稱是「短视频文案」。說明中的按鈕沿用 App 的簡體字，方便你對照螢幕。以下按 GitHub 2.1.2 版說明。若使用網盤 2.1.1，翻譯模型已內建，回報及留言請直接使用本頁連結。
 
@@ -42,12 +42,12 @@ ed7f7a12a60e4f2ed940059bc06828eec4290d0a15ad0035240cb08abf27efe4
 **GitHub 2.1.2**　以下為新版安裝方法。兩個版本擇一即可。
 
 1. 使用 **64 位 Android 8.0 或以上**的手機，建議在 Wi-Fi 下下載。正式版含 ARM64 與 x86_64，沒有 iPhone 版。大型離線模型對記憶體和儲存空間要求較高，建議先留出約 12 GB，影片和匯出檔另計。
-2. 到 [發行頁](https://github.com/shihwally/short-video-copywriter/releases) 展開 **Assets**，只下載 **WenanStudio-2.1.2.apk**，大小約 1.92 GB。下載程式不必登入 GitHub。Source code 是開發者用的壓縮檔，GGUF 是選用的翻譯模型。
+2. 到 [發行頁](https://github.com/shihwally/short-video-copywriter/releases/tag/v2.1.2) 展開 **Assets**，只下載 **WenanStudio-2.1.2.apk**，大小約 1.92 GB。下載程式不必登入 GitHub。Source code 是開發者用的壓縮檔，GGUF 是選用的翻譯模型。
 3. 等待下載完成，在手機「檔案管理 → 下載」點選 APK。請核對來源是本專案的 Releases。若 Android 要求允許此來源安裝，只對這次所用且信任的瀏覽器或檔案管理器授權。安裝完可以關閉此權限。無需 USB 偵錯或關閉安全防護。
 4. 已有同簽名版本時，先[備份](#backup)，再選「更新」。如果出現簽名衝突，請停止並核對應用程式來源，保留原版資料。
 5. 開啟「短视频文案」。首頁顯示「手机离线」「2B 内置」即可開始。看到「未配对电脑」很正常。初次使用某些工具會在本機解出及檢查模型，請等待進度完成。
 
-若安裝時提示檔案不完整，請先比對位元組數和 [SHA-256 清單](https://github.com/shihwally/short-video-copywriter/releases)。只有讀取影片、拍照、錄音等需要相應權限的操作，才需依畫面選擇檔案或允許存取。無需先交出任何社交平台帳密。
+若安裝時提示檔案不完整，請先比對位元組數和 [SHA-256 清單](https://github.com/shihwally/short-video-copywriter/releases/download/v2.1.2/SHA256SUMS.txt)。只有讀取影片、拍照、錄音等需要相應權限的操作，才需依畫面選擇檔案或允許存取。無需先交出任何社交平台帳密。
 
 <a id="draft"></a>
 ## 2. 從主題到一篇口播稿
@@ -55,9 +55,9 @@ ed7f7a12a60e4f2ed940059bc06828eec4290d0a15ad0035240cb08abf27efe4
 <table><tr><td width="36%"><img src="images/create.png" width="255" alt="創作頁搜尋欄與影片腳本卡片"></td><td valign="top">
 
 1. 點底部「创作」，在上方輸入「视频脚本」。也可以按「短视频」「自媒体」等分類找工具。
-2. 開啟「视频脚本」，在「主题/关键词」填入想講的事。下方有一個可直接嘗試的例子。
+2. 開啟「视频脚本」，在「主题/关键词」填入想講的事。第一次可以按右上角「填入示例」，直接使用「周末乘火车去海边，傍晚回来」。
 3. 「想要内容」選「口播稿」，「风格」選「简洁」。想先規劃結構，可以改選「脚本大纲」。
-4. 點「开始生成」。完成後先檢查專有名詞、數字、引用和口吻。文字可直接修改，按「保存修改」保存。
+4. 點「开始生成」。結果可能同時有鏡頭建議和口播段落，錄音時可先複製「口播稿」下方的文字。實際長度請先試讀，並檢查專有名詞、數字、引用和口吻。文字可直接修改，按「保存修改」保存。
 5. 需要標題時可將內容複製回同一表單，改選「短视频标题」。需要精簡可在結果點「继续处理」再改寫或摘要。
 6. 在「我的 → 历史记录」找回成稿。結果頁可「复制结果」「导出」或「分享」，依工具提供的格式保存。
 
@@ -125,7 +125,7 @@ ed7f7a12a60e4f2ed940059bc06828eec4290d0a15ad0035240cb08abf27efe4
 ### 選用專用翻譯模型
 
 1. 在首頁點「切换」，或「我的 → 运行模式」，向下捲動到「离线翻译」。
-2. 點「下载模型」或[直接取得 MADLAD-400 模型](https://github.com/shihwally/short-video-copywriter/releases)。該檔約 1.86 GB，下載和匯入期間建議至少有 4 GB 可用空間。也可從[相同版本的模型上游](https://huggingface.co/hs-hf/madlad400-3b-mt-gguf/resolve/15a0654f1611cdac1a3d0c5c8bfd31dd6f63f36b/madlad400-3b-mt-q4_k_m.gguf)取得。
+2. 點「下载模型」或[直接取得 MADLAD-400 模型](https://github.com/shihwally/short-video-copywriter/releases/download/v2.1.2/madlad400-3b-mt-q4_k_m.gguf)。該檔約 1.86 GB，下載和匯入期間建議至少有 4 GB 可用空間。也可從[相同版本的模型上游](https://huggingface.co/hs-hf/madlad400-3b-mt-gguf/resolve/15a0654f1611cdac1a3d0c5c8bfd31dd6f63f36b/madlad400-3b-mt-q4_k_m.gguf)取得。
 3. 下載完回到此頁，點「导入翻译模型」，找到 `madlad400-3b-mt-q4_k_m.gguf`。請不要把 GGUF 當成 APK 安裝，也不要選上方的 4B 寫作模型入口。
 4. App 會核對大小與 SHA-256。回到「离线翻译」看到「已启用 MADLAD-400」後，之後可離線使用。遇到校驗失敗，請重下完整原檔。部分語言和特殊文體仍由通用模型處理。
 5. 只有持有與程式清單匹配的 4B 寫作增強包時才使用「从手机导入 4B 增强包」。本版不附該可選 ZIP，日常創作可直接用 2B。
@@ -148,8 +148,11 @@ ed7f7a12a60e4f2ed940059bc06828eec4290d0a15ad0035240cb08abf27efe4
 <a id="backup"></a>
 ## 8. 素材、草稿與換機
 
-1. 在「文案素材」加入個人素材。支援 CSV、TSV、JSON、TXT、Markdown。先預覽，核對筆數及分類後再確認。「分类、标题、正文」一致的素材會去重。
+1. 在「文案素材」按「批量导入 → 选择文件」。支援 CSV、TSV、JSON、TXT、Markdown。先預覽，核對筆數及分類後再按「确认导入」。「分类、标题、正文」一致的素材會去重。
 2. CSV 建議使用 UTF-8，第一列至少包含「标题」「正文」兩欄。「分类」可選。TXT 多篇文章用獨立的 `---` 行分隔。[CSV 範例](导入示例.csv) · [JSON 範例](导入示例.json) · [TXT 範例](导入示例.txt)
+
+   用上面的範例練習時，在 GitHub 檔案頁選「Download raw file」下載原檔。CSV 有 3 筆，JSON 有 2 筆，TXT 有 2 筆。若只想試一次，選 CSV 即可。
+
 3. 每批至多 500 筆，超過筆數或單批大小時自動分批。原始檔合計請控制在 16 MB 內，超長文章另拆檔。
 4. 換機前先在「我的 → 设置 → 备份手机文案」保存 JSON，再從「文案素材 → 导出」備份素材。新手機可在「历史记录」批量匯入草稿，素材則在「文案素材」匯入。
 5. **另存影片、錄音、圖片與字幕。** JSON 不含媒體附件和模型。卸載或清除應用程式資料前，請檢查匯出的備份能開啟。

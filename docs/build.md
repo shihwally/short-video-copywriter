@@ -2,7 +2,7 @@
 
 [回到首頁](../README.md) · [一般使用指南](guide.md) · [第三方聲明](../THIRD_PARTY_NOTICES.md)
 
-這是 Android 客戶端、共用網頁介面和可選 Python 工作室的原始碼。手機用戶直接下載 [2.1.2 APK](https://github.com/shihwally/short-video-copywriter/releases) 即可。以下命令以 Windows 11 x64、PowerShell 和 Python 3.12 為例。
+這是 Android 客戶端、共用網頁介面和可選 Python 工作室的原始碼。手機用戶直接下載 [2.1.2 APK](https://github.com/shihwally/short-video-copywriter/releases/download/v2.1.2/WenanStudio-2.1.2.apk) 即可。以下命令以 Windows 11 x64、PowerShell 和 Python 3.12 為例。
 
 | 路徑 | 用途 |
 | --- | --- |
@@ -24,7 +24,9 @@ $py = (Resolve-Path .venv/Scripts/python.exe).Path
 & $py -m pip install -r requirements.txt -r requirements-tests.txt
 ```
 
-從 [Releases](https://github.com/shihwally/short-video-copywriter/releases) 下載同版本 APK，放在專案**上一層**，保留 `WenanStudio-2.1.2.apk` 名稱。不要放在專案的 `dist`，那裡是自己的簽名產物輸出位置。先比對 [SHA-256 清單](https://github.com/shihwally/short-video-copywriter/releases)。
+建置本版請使用同版本 2.1.2 的 GitHub APK。首頁置頂的網盤提供 2.1.1，適合直接安裝，版本及內含模型與本次編譯流程不同。
+
+從 [Releases](https://github.com/shihwally/short-video-copywriter/releases/tag/v2.1.2) 下載同版本 APK，放在專案**上一層**，保留 `WenanStudio-2.1.2.apk` 名稱。不要放在專案的 `dist`，那裡是自己的簽名產物輸出位置。先比對 [SHA-256 清單](https://github.com/shihwally/short-video-copywriter/releases/download/v2.1.2/SHA256SUMS.txt)。
 
 ## 還原 Android 元件並建置
 
